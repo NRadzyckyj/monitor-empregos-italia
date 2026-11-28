@@ -1,23 +1,95 @@
 {
-  "updated_at": "2026-11-27T22:15:47+00:00",
+  "updated_at": "2026-11-28T21:13:07+00:00",
   "coverage": {
     "Restworld": {
-      "status": "falhou",
-      "checked_at": "2026-11-27T22:15:47+00:00",
-      "detail": "HTTP Error 401: Unauthorized"
+      "status": "público concluído",
+      "checked_at": "2026-11-28T21:13:07+00:00",
+      "found": 7
     },
     "Rysto": {
-      "status": "falhou",
-      "checked_at": "2026-11-27T22:15:47+00:00",
-      "detail": "HTTP Error 401: Unauthorized"
+      "status": "público concluído",
+      "checked_at": "2026-11-28T21:13:07+00:00",
+      "found": 0
     },
     "RestartGO": {
-      "status": "falhou",
-      "checked_at": "2026-11-27T22:15:47+00:00",
-      "detail": "HTTP Error 401: Unauthorized"
+      "status": "público concluído",
+      "checked_at": "2026-11-28T21:13:07+00:00",
+      "found": 0
     }
   },
   "jobs": [
+    {
+      "id": "2a6d2ea475dea797dae8",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Aiuto cuoco/a per ristorante pizzeria formale Aiuto cuoco",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-cuoco-drezzo-obm",
+      "details": "Aiuto cuoco/a per ristorante pizzeria formale Aiuto cuoco€1.500 - 2.000 netti Full time ![Image 1](https://restworld-assets.s3.amazonaws.com/b6deda01fe24410b8c713973316fdc8a.png?w=3840) Ristorante pizzeria Rossodisera Drezzo 27/11/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-28T21:13:07+00:00",
+      "last_seen": "2026-11-28T21:13:07+00:00",
+      "active": true,
+      "alerted_at": "2026-11-28T21:13:07+00:00"
+    },
+    {
+      "id": "bb9b32349b1178760a64",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per locale Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-sora-qok",
+      "details": "Cameriere/a per locale Cameriere€21k RAL Full time Jazz Inn Sora 27/11/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-28T21:13:07+00:00",
+      "last_seen": "2026-11-28T21:13:07+00:00",
+      "active": true,
+      "alerted_at": "2026-11-28T21:13:07+00:00"
+    },
+    {
+      "id": "f4ded57c822d71a3fc7c",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per ristorante pizzeria formale Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-drezzo-kbt",
+      "details": "Cameriere/a per ristorante pizzeria formale Cameriere€1.200 - 1.500 netti Full time ![Image 2](https://restworld-assets.s3.amazonaws.com/b6deda01fe24410b8c713973316fdc8a.png?w=3840) Ristorante pizzeria Rossodisera Drezzo 27/11/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-28T21:13:07+00:00",
+      "last_seen": "2026-11-28T21:13:07+00:00",
+      "active": true,
+      "alerted_at": "2026-11-28T21:13:07+00:00"
+    },
+    {
+      "id": "a1f705b83f7453b2f159",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Hostess di sala per enoteca Hostess di sala",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-hostess-di-sala-milano-isi",
+      "details": "Hostess di sala per enoteca Hostess di sala€23k - 35k RAL Full time Enoteca Cotti dal 1952 Milano 27/11/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-28T21:13:07+00:00",
+      "last_seen": "2026-11-28T21:13:07+00:00",
+      "active": true,
+      "alerted_at": "2026-11-28T21:13:07+00:00"
+    },
     {
       "id": "12a1f006d4fe2d36b8c6",
       "source": "Restworld",
@@ -9160,78 +9232,6 @@
       "last_seen": "2026-11-09T23:06:33+00:00",
       "active": false,
       "alerted_at": null
-    },
-    {
-      "id": "ede88977ca9a0bb381ca",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per gastronomia e salumeria Cameriere",
-      "url": "http://www.restworld.it/posizione/offerta-di-lavoro-cameriere-milano-nqa",
-      "details": "Cameriere/a per gastronomia e salumeria Cameriere€1600-2000 Full time Gastronomia e salumeria Civelli Milano 12/09/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-09-12T13:40:41+00:00",
-      "last_seen": "2026-09-15T13:44:52+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "27e15d54d16d5f527897",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per griglieria Cameriere",
-      "url": "http://www.restworld.it/posizione/offerta-di-lavoro-cameriere-como-fyn",
-      "details": "Cameriere/a per griglieria Cameriere€1500-1800 Full time OLD AMERICA Griglieria, Birreria e Pizzeria - Como Como 15/09/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-09-15T13:44:52+00:00",
-      "last_seen": "2026-09-20T13:41:01+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "5b86092a1279ceb79fa6",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per hotel 5 stelle Cameriere",
-      "url": "http://www.restworld.it/posizione/offerta-di-lavoro-cameriere-manacor-fwn",
-      "details": "Cameriere/a per hotel 5 stelle Cameriere€2302.67 Full time La Reserva Rotana Golfhotel 5*Manacor 14/09/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-09-15T13:44:52+00:00",
-      "last_seen": "2026-09-19T13:40:33+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "d86805ba492fc9951497",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Pizzaiolo/a per pizzeria e ristorante Pizzaiolo",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-pizzaiolo-lipomo-nhj",
-      "details": "Pizzaiolo/a per pizzeria e ristorante Pizzaiolo€1.900 - 2.300 netti Full time Delfino Blu Lipomo 23/11/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-24T01:09:12+00:00",
-      "last_seen": "2026-11-24T01:09:12+00:00",
-      "active": false,
-      "alerted_at": "2026-11-24T01:09:12+00:00"
     }
   ]
 }
