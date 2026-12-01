@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-11-29T21:25:41+00:00",
+  "updated_at": "2026-12-01T04:05:46+00:00",
   "coverage": {
     "Restworld": {
       "status": "público concluído",
-      "checked_at": "2026-11-29T21:25:41+00:00",
-      "found": 50
+      "checked_at": "2026-12-01T04:05:46+00:00",
+      "found": 7
     },
     "Rysto": {
       "status": "público concluído",
-      "checked_at": "2026-11-29T21:25:41+00:00",
+      "checked_at": "2026-12-01T04:05:46+00:00",
       "found": 0
     },
     "RestartGO": {
       "status": "público concluído",
-      "checked_at": "2026-11-29T21:25:41+00:00",
+      "checked_at": "2026-12-01T04:05:46+00:00",
       "found": 0
     }
   },
   "jobs": [
     {
-      "id": "3d17ed2b1ca58a7756d6",
+      "id": "5a5687904d3d0bc2f8b6",
       "source": "Restworld",
       "confidence": "alta",
-      "title": "Addetto/a banco per bar Addetto banco",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-banco-roma-rwc",
-      "details": "Addetto/a banco per bar Addetto banco€1.000 - 1.300 lordi Part time Bar in centro sportivo Roma 24/11/26",
+      "title": "Addetti/e cucina Old Wild West - Opportunità a SAN BENEDETTO DEL TRONTO Addetto cucina",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-cucina-san_benedetto_del_tronto-bjd",
+      "details": "Addetti/e cucina Old Wild West - Opportunità a SAN BENEDETTO DEL TRONTO Addetto cucina€20.9k - 23.2k RAL Part time Old Wild West San Benedetto del Tronto San Benedetto del Tronto 30/11/26",
       "priority": 6,
       "reasons": [
         "temporário/part-time",
@@ -32,18 +32,18 @@
         "fonte verificada"
       ],
       "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-29T21:25:41+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
+      "first_seen": "2026-12-01T04:05:46+00:00",
+      "last_seen": "2026-12-01T04:05:46+00:00",
       "active": true,
-      "alerted_at": "2026-11-29T21:25:41+00:00"
+      "alerted_at": "2026-12-01T04:05:46+00:00"
     },
     {
-      "id": "dbf42be288a4854ae437",
+      "id": "8133ae6b9012f2fdbc0d",
       "source": "Restworld",
       "confidence": "alta",
-      "title": "Addetto/a banco per bar bistrot e coworking Addetto banco",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-banco-milano-vht",
-      "details": "Addetto/a banco per bar bistrot e coworking Addetto banco€797 netti Part time ohWell Oasi Milano 26/11/26",
+      "title": "Addetti/e cucina Old Wild West - Opportunità a VALDICHIANA Aiuto cuoco",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-cuoco-foiano_della_chiana-oei",
+      "details": "Addetti/e cucina Old Wild West - Opportunità a VALDICHIANA Aiuto cuoco€20.9k - 23.2k RAL Part time Old Wild West Foiano della Chiana Foiano della Chiana 30/11/26",
       "priority": 6,
       "reasons": [
         "temporário/part-time",
@@ -51,18 +51,18 @@
         "fonte verificada"
       ],
       "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-29T21:25:41+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
+      "first_seen": "2026-12-01T04:05:46+00:00",
+      "last_seen": "2026-12-01T04:05:46+00:00",
       "active": true,
-      "alerted_at": "2026-11-29T21:25:41+00:00"
+      "alerted_at": "2026-12-01T04:05:46+00:00"
     },
     {
-      "id": "786f7bccd43072563b46",
+      "id": "f56190994a6376a262e6",
       "source": "Restworld",
       "confidence": "alta",
-      "title": "Addetto/a banco per caffetteria Addetto banco",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-banco-anzano_del_parco-vmj",
-      "details": "Addetto/a banco per caffetteria Addetto banco€8 - 10 netti all'ora Part time Café degli Artisti Anzano del Parco 26/11/26",
+      "title": "Cameriere/a per pizzeria gourmet Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-roletto-yyx",
+      "details": "Cameriere/a per pizzeria gourmet Cameriere€680 lordi Part time ![Image 6](https://restworld-assets.s3.amazonaws.com/ef44c1541d9240148d678e41e5a69fd3.png?w=3840) Mangia mangia (Roletto)Roletto 30/11/26",
       "priority": 6,
       "reasons": [
         "temporário/part-time",
@@ -70,18 +70,18 @@
         "fonte verificada"
       ],
       "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-29T21:25:41+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
+      "first_seen": "2026-12-01T04:05:46+00:00",
+      "last_seen": "2026-12-01T04:05:46+00:00",
       "active": true,
-      "alerted_at": "2026-11-29T21:25:41+00:00"
+      "alerted_at": "2026-12-01T04:05:46+00:00"
     },
     {
-      "id": "8e46ee90fde095192ea2",
+      "id": "c6f6e734105952233ef6",
       "source": "Restworld",
       "confidence": "alta",
-      "title": "Addetto/a cucina per hamburgeria informale Addetto cucina",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-cucina-bari-nlt",
-      "details": "Addetto/a cucina per hamburgeria informale Addetto cucina€800 - 1.200 lordi Part time ![Image 9](https://restworld-assets.s3.amazonaws.com/1b5a0336137645fd8443233513ae6a23.png?w=3840) Smashers - Bari Bari 26/11/26",
+      "title": "Cameriere/a per pizzeria informale Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-torino-cvh",
+      "details": "Cameriere/a per pizzeria informale Cameriere€680 lordi Part time ![Image 5](https://restworld-assets.s3.amazonaws.com/a77c5762fe6b4789b57475fe8d872b3b.jpg?w=3840) Mangia Mangia (Torino)Torino 30/11/26",
       "priority": 6,
       "reasons": [
         "temporário/part-time",
@@ -89,411 +89,44 @@
         "fonte verificada"
       ],
       "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-29T21:25:41+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
+      "first_seen": "2026-12-01T04:05:46+00:00",
+      "last_seen": "2026-12-01T04:05:46+00:00",
       "active": true,
-      "alerted_at": "2026-11-29T21:25:41+00:00"
+      "alerted_at": "2026-12-01T04:05:46+00:00"
     },
     {
-      "id": "a04ab001049a8b6834e9",
+      "id": "dd1b30f3ffe595e20e18",
       "source": "Restworld",
       "confidence": "alta",
-      "title": "Addetto/a cucina per piadineria Addetto cucina",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-cucina-verona-aip",
-      "details": "Addetto/a cucina per piadineria Addetto cucina€1.050 - 1.200 netti Part time Verona 24/11/26",
-      "priority": 6,
+      "title": "Banconista bar per bistrot informale Banconista bar",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-roma-jbb",
+      "details": "Banconista bar per bistrot informale Banconista bar€1.400 - 1.600 netti Full time ![Image 7](https://restworld-assets.s3.amazonaws.com/dcb2f1c3280e40cc82a6c73cb7fa6c5e.jpg?w=3840) Er Caffettiere Roma 30/11/26",
+      "priority": 3,
       "reasons": [
-        "temporário/part-time",
         "sem experiência longa explícita",
         "fonte verificada"
       ],
       "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-29T21:25:41+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
-      "active": true,
-      "alerted_at": null
-    },
-    {
-      "id": "7ded69c70707eb7efe61",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Aiuto cuoco/a per taverna Aiuto cuoco",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-cuoco-civitavecchia-ade",
-      "details": "Aiuto cuoco/a per taverna Aiuto cuoco€1.200 - 1.400 netti Part time Ristorante Taverna dell'Olmo Civitavecchia 26/11/26",
-      "priority": 6,
-      "reasons": [
-        "temporário/part-time",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-29T21:25:41+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
+      "first_seen": "2026-12-01T04:05:46+00:00",
+      "last_seen": "2026-12-01T04:05:46+00:00",
       "active": true,
       "alerted_at": null
     },
     {
-      "id": "9b05a8e2cd51fb1f3f75",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Banconista bar per bistrot e bakery Banconista bar",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-bologna-fgj",
-      "details": "Banconista bar per bistrot e bakery Banconista bar€700 - 1.000 netti Part time AMALI - Cafè, Bakery & Bistrot Bologna 23/11/26",
-      "priority": 6,
-      "reasons": [
-        "temporário/part-time",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-24T01:09:12+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
-      "active": true,
-      "alerted_at": "2026-11-24T01:09:12+00:00"
-    },
-    {
-      "id": "4c39ed53f58b1d05597c",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per agriturismo Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-vetralla-apj",
-      "details": "Cameriere/a per agriturismo Cameriere€1.000 - 1.300 netti Part time Le Moline Vetralla 29/11/26",
-      "priority": 6,
-      "reasons": [
-        "temporário/part-time",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-29T21:25:41+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
-      "active": true,
-      "alerted_at": null
-    },
-    {
-      "id": "b99e029558fa986ae502",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per bar Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-parma-cps",
-      "details": "Cameriere/a per bar Cameriere€1.250 - 1.400 netti Part time Barino Parma 25/11/26",
-      "priority": 6,
-      "reasons": [
-        "temporário/part-time",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-29T21:25:41+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
-      "active": true,
-      "alerted_at": null
-    },
-    {
-      "id": "53251d5f3a91c21dc71f",
+      "id": "2cbfa54ea6aeda397828",
       "source": "Restworld",
       "confidence": "alta",
       "title": "Cameriere/a per pizzeria Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-roma-xjy",
-      "details": "Cameriere/a per pizzeria Cameriere€1.040 - 1.280 netti Part time L’Elementare - San Giovanni Roma 25/11/26",
-      "priority": 6,
-      "reasons": [
-        "temporário/part-time",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-29T21:25:41+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
-      "active": true,
-      "alerted_at": null
-    },
-    {
-      "id": "23786403969fe2d27f9b",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Capo pizzaiolo/a per ristorante e pizzeria Capo pizzaiolo",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-capo-pizzaiolo-vittorio_veneto-kau",
-      "details": "Capo pizzaiolo/a per ristorante e pizzeria Capo pizzaiolo€1.900 - 2.500 netti Full time Fame da Condividere Vittorio Veneto 26/11/26",
-      "priority": 6,
-      "reasons": [
-        "menciona moradia ou refeições",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-29T21:25:41+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
-      "active": true,
-      "alerted_at": null
-    },
-    {
-      "id": "86a60a26cb06a8dd9678",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Addetto/a banco per pasticceria e caffetteria Addetto banco",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-banco-pilastro-enr",
-      "details": "Addetto/a banco per pasticceria e caffetteria Addetto banco€1.300 - 1.600 netti Full time Pasticceria Zarotti Pilastro 25/11/26",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-fermo-ckv",
+      "details": "Cameriere/a per pizzeria Cameriere€1.300 - 1.600 netti Full time Fermo 30/11/26",
       "priority": 3,
       "reasons": [
         "sem experiência longa explícita",
         "fonte verificada"
       ],
       "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-29T21:25:41+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
-      "active": true,
-      "alerted_at": null
-    },
-    {
-      "id": "3aec46a5d9a324581f8c",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Aiuto cuoco/a per locale informale Aiuto cuoco",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-cuoco-terni-mjd",
-      "details": "Aiuto cuoco/a per locale informale Aiuto cuoco€1.300 - 1.600 netti Full time ![Image 11](https://restworld-assets.s3.amazonaws.com/acbf0fe19eed4e8c919745145264477a.jpg?w=3840) Poscargano Cibo e ospitalità dal 1890 Terni 25/11/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-29T21:25:41+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
-      "active": true,
-      "alerted_at": null
-    },
-    {
-      "id": "f6957f11cc93e6909177",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Aiuto cuoco/a per resort Aiuto cuoco",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-cuoco-gubbio-kkg",
-      "details": "Aiuto cuoco/a per resort Aiuto cuoco€1.300 - 1.800 netti Full time Tenuta Borgo Santa Cecilia Gubbio 29/11/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-29T21:25:41+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
-      "active": true,
-      "alerted_at": null
-    },
-    {
-      "id": "2a6d2ea475dea797dae8",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Aiuto cuoco/a per ristorante pizzeria formale Aiuto cuoco",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-cuoco-drezzo-obm",
-      "details": "Aiuto cuoco/a per ristorante pizzeria formale Aiuto cuoco€1.500 - 2.000 netti Full time ![Image 4](https://restworld-assets.s3.amazonaws.com/b6deda01fe24410b8c713973316fdc8a.png?w=3840) Ristorante pizzeria Rossodisera Drezzo 27/11/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-28T21:13:07+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
-      "active": true,
-      "alerted_at": "2026-11-28T21:13:07+00:00"
-    },
-    {
-      "id": "a0f9fa0580d6984f3976",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per chalet Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-antronapiana-tox",
-      "details": "Cameriere/a per chalet Cameriere€1.400 - 1.600 netti Full time ![Image 3](https://restworld-assets.s3.amazonaws.com/d227303b67f442ffb4962ee416c32b8f_orig.jpg?w=3840) Lo Chalet - da Luca Antronapiana 29/11/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-29T21:25:41+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
-      "active": true,
-      "alerted_at": null
-    },
-    {
-      "id": "bb9b32349b1178760a64",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per locale Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-sora-qok",
-      "details": "Cameriere/a per locale Cameriere€21k RAL Full time Jazz Inn Sora 27/11/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-28T21:13:07+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
-      "active": true,
-      "alerted_at": "2026-11-28T21:13:07+00:00"
-    },
-    {
-      "id": "b3784ae4542ec5246c47",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per locale Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-bergamo-njo",
-      "details": "Cameriere/a per locale Cameriere€1.200 - 1.400 netti Full time Bergamo 28/11/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-29T21:25:41+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
-      "active": true,
-      "alerted_at": null
-    },
-    {
-      "id": "271ed45c9cd2e798df3b",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per ristorante di cucina pugliese Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-roma-zdu",
-      "details": "Cameriere/a per ristorante di cucina pugliese Cameriere€1.650 - 1.750 netti Full time I MASSARI Roma 24/11/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-29T21:25:41+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
-      "active": true,
-      "alerted_at": null
-    },
-    {
-      "id": "9a701d226230c07b990c",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per ristorante e pizzeria Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-dormelletto-sfd",
-      "details": "Cameriere/a per ristorante e pizzeria Cameriere€1.600 netti Full time Pan Pan Dormelletto 29/11/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-29T21:25:41+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
-      "active": true,
-      "alerted_at": null
-    },
-    {
-      "id": "f4ded57c822d71a3fc7c",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per ristorante pizzeria formale Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-drezzo-kbt",
-      "details": "Cameriere/a per ristorante pizzeria formale Cameriere€1.200 - 1.500 netti Full time ![Image 5](https://restworld-assets.s3.amazonaws.com/b6deda01fe24410b8c713973316fdc8a.png?w=3840) Ristorante pizzeria Rossodisera Drezzo 27/11/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-28T21:13:07+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
-      "active": true,
-      "alerted_at": "2026-11-28T21:13:07+00:00"
-    },
-    {
-      "id": "89b73abe7b990b175f4d",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per trattoria Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-novagli-bws",
-      "details": "Cameriere/a per trattoria Cameriere€1.700 - 2.300 netti Full time Trattoria Rosy Novagli 25/11/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-29T21:25:41+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
-      "active": true,
-      "alerted_at": null
-    },
-    {
-      "id": "142efca8f52ba98a5fe6",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Gelatiere/a per gelateria Gelatiere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-gelatiere-milano-jcm",
-      "details": "Gelatiere/a per gelateria Gelatiere€21.4k - 22.2k RAL Full time Artico Gelateria - Città Studi Milano 24/11/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-29T21:25:41+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
-      "active": true,
-      "alerted_at": null
-    },
-    {
-      "id": "a1f705b83f7453b2f159",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Hostess di sala per enoteca Hostess di sala",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-hostess-di-sala-milano-isi",
-      "details": "Hostess di sala per enoteca Hostess di sala€23k - 35k RAL Full time Enoteca Cotti dal 1952 Milano 27/11/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-28T21:13:07+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
-      "active": true,
-      "alerted_at": "2026-11-28T21:13:07+00:00"
-    },
-    {
-      "id": "d86805ba492fc9951497",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Pizzaiolo/a per pizzeria e ristorante Pizzaiolo",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-pizzaiolo-lipomo-nhj",
-      "details": "Pizzaiolo/a per pizzeria e ristorante Pizzaiolo€1.900 - 2.300 netti Full time Delfino Blu Lipomo 23/11/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-29T21:25:41+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
-      "active": true,
-      "alerted_at": null
-    },
-    {
-      "id": "0de26e37805f0e0e27e4",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Pizzaiolo/a per pizzeria romana a Trastevere Pizzaiolo",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-pizzaiolo-roma-iwg",
-      "details": "Pizzaiolo/a per pizzeria romana a Trastevere Pizzaiolo€22k - 25k RAL Full time L'Elementare - Trastevere Roma 25/11/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-29T21:25:41+00:00",
-      "last_seen": "2026-11-29T21:25:41+00:00",
+      "first_seen": "2026-12-01T04:05:46+00:00",
+      "last_seen": "2026-12-01T04:05:46+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -1163,6 +796,63 @@
       "alerted_at": "2026-09-01T13:43:34+00:00"
     },
     {
+      "id": "3d17ed2b1ca58a7756d6",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Addetto/a banco per bar Addetto banco",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-banco-roma-rwc",
+      "details": "Addetto/a banco per bar Addetto banco€1.000 - 1.300 lordi Part time Bar in centro sportivo Roma 24/11/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-29T21:25:41+00:00",
+      "last_seen": "2026-11-29T21:25:41+00:00",
+      "active": false,
+      "alerted_at": "2026-11-29T21:25:41+00:00"
+    },
+    {
+      "id": "dbf42be288a4854ae437",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Addetto/a banco per bar bistrot e coworking Addetto banco",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-banco-milano-vht",
+      "details": "Addetto/a banco per bar bistrot e coworking Addetto banco€797 netti Part time ohWell Oasi Milano 26/11/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-29T21:25:41+00:00",
+      "last_seen": "2026-11-29T21:25:41+00:00",
+      "active": false,
+      "alerted_at": "2026-11-29T21:25:41+00:00"
+    },
+    {
+      "id": "786f7bccd43072563b46",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Addetto/a banco per caffetteria Addetto banco",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-banco-anzano_del_parco-vmj",
+      "details": "Addetto/a banco per caffetteria Addetto banco€8 - 10 netti all'ora Part time Café degli Artisti Anzano del Parco 26/11/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-29T21:25:41+00:00",
+      "last_seen": "2026-11-29T21:25:41+00:00",
+      "active": false,
+      "alerted_at": "2026-11-29T21:25:41+00:00"
+    },
+    {
       "id": "b78b223bd99cc904cafe",
       "source": "Restworld",
       "confidence": "alta",
@@ -1429,6 +1119,25 @@
       "alerted_at": "2026-11-22T20:26:42+00:00"
     },
     {
+      "id": "8e46ee90fde095192ea2",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Addetto/a cucina per hamburgeria informale Addetto cucina",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-cucina-bari-nlt",
+      "details": "Addetto/a cucina per hamburgeria informale Addetto cucina€800 - 1.200 lordi Part time ![Image 9](https://restworld-assets.s3.amazonaws.com/1b5a0336137645fd8443233513ae6a23.png?w=3840) Smashers - Bari Bari 26/11/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-29T21:25:41+00:00",
+      "last_seen": "2026-11-29T21:25:41+00:00",
+      "active": false,
+      "alerted_at": "2026-11-29T21:25:41+00:00"
+    },
+    {
       "id": "31e903b424fffefa79a8",
       "source": "Restworld",
       "confidence": "alta",
@@ -1446,6 +1155,25 @@
       "last_seen": "2026-11-18T21:31:38+00:00",
       "active": false,
       "alerted_at": "2026-11-18T21:31:38+00:00"
+    },
+    {
+      "id": "a04ab001049a8b6834e9",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Addetto/a cucina per piadineria Addetto cucina",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-cucina-verona-aip",
+      "details": "Addetto/a cucina per piadineria Addetto cucina€1.050 - 1.200 netti Part time Verona 24/11/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-29T21:25:41+00:00",
+      "last_seen": "2026-11-29T21:25:41+00:00",
+      "active": false,
+      "alerted_at": null
     },
     {
       "id": "ef33dfabbf69bcc6ba9a",
@@ -1961,6 +1689,25 @@
       "alerted_at": "2026-10-06T19:00:09+00:00"
     },
     {
+      "id": "7ded69c70707eb7efe61",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Aiuto cuoco/a per taverna Aiuto cuoco",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-cuoco-civitavecchia-ade",
+      "details": "Aiuto cuoco/a per taverna Aiuto cuoco€1.200 - 1.400 netti Part time Ristorante Taverna dell'Olmo Civitavecchia 26/11/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-29T21:25:41+00:00",
+      "last_seen": "2026-11-29T21:25:41+00:00",
+      "active": false,
+      "alerted_at": null
+    },
+    {
       "id": "6fc7775690972582013c",
       "source": "Restworld",
       "confidence": "alta",
@@ -2187,6 +1934,25 @@
       "last_seen": "2026-09-09T13:45:37+00:00",
       "active": false,
       "alerted_at": "2026-09-05T13:39:44+00:00"
+    },
+    {
+      "id": "9b05a8e2cd51fb1f3f75",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Banconista bar per bistrot e bakery Banconista bar",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-bologna-fgj",
+      "details": "Banconista bar per bistrot e bakery Banconista bar€700 - 1.000 netti Part time AMALI - Cafè, Bakery & Bistrot Bologna 23/11/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-24T01:09:12+00:00",
+      "last_seen": "2026-11-29T21:25:41+00:00",
+      "active": false,
+      "alerted_at": "2026-11-24T01:09:12+00:00"
     },
     {
       "id": "0e6c4ca79ab1175d2014",
@@ -2759,6 +2525,25 @@
       "alerted_at": "2026-09-01T13:43:34+00:00"
     },
     {
+      "id": "4c39ed53f58b1d05597c",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per agriturismo Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-vetralla-apj",
+      "details": "Cameriere/a per agriturismo Cameriere€1.000 - 1.300 netti Part time Le Moline Vetralla 29/11/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-29T21:25:41+00:00",
+      "last_seen": "2026-11-29T21:25:41+00:00",
+      "active": false,
+      "alerted_at": null
+    },
+    {
       "id": "cba02f25fa5d6d3f117c",
       "source": "Restworld",
       "confidence": "alta",
@@ -2833,6 +2618,25 @@
       "last_seen": "2026-10-08T19:22:49+00:00",
       "active": false,
       "alerted_at": "2026-10-06T19:00:09+00:00"
+    },
+    {
+      "id": "b99e029558fa986ae502",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per bar Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-parma-cps",
+      "details": "Cameriere/a per bar Cameriere€1.250 - 1.400 netti Part time Barino Parma 25/11/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-29T21:25:41+00:00",
+      "last_seen": "2026-11-29T21:25:41+00:00",
+      "active": false,
+      "alerted_at": null
     },
     {
       "id": "f16873ebba2065af5171",
@@ -3460,6 +3264,25 @@
       "last_seen": "2026-09-01T13:43:34+00:00",
       "active": false,
       "alerted_at": "2026-08-31T13:38:18+00:00"
+    },
+    {
+      "id": "53251d5f3a91c21dc71f",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per pizzeria Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-roma-xjy",
+      "details": "Cameriere/a per pizzeria Cameriere€1.040 - 1.280 netti Part time L’Elementare - San Giovanni Roma 25/11/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-29T21:25:41+00:00",
+      "last_seen": "2026-11-29T21:25:41+00:00",
+      "active": false,
+      "alerted_at": null
     },
     {
       "id": "d97833e82790a81245b6",
@@ -4201,6 +4024,25 @@
       "last_seen": "2026-09-07T13:45:03+00:00",
       "active": false,
       "alerted_at": "2026-09-04T13:43:23+00:00"
+    },
+    {
+      "id": "23786403969fe2d27f9b",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Capo pizzaiolo/a per ristorante e pizzeria Capo pizzaiolo",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-capo-pizzaiolo-vittorio_veneto-kau",
+      "details": "Capo pizzaiolo/a per ristorante e pizzeria Capo pizzaiolo€1.900 - 2.500 netti Full time Fame da Condividere Vittorio Veneto 26/11/26",
+      "priority": 6,
+      "reasons": [
+        "menciona moradia ou refeições",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-29T21:25:41+00:00",
+      "last_seen": "2026-11-29T21:25:41+00:00",
+      "active": false,
+      "alerted_at": null
     },
     {
       "id": "298470119fb4a33b199c",
@@ -5390,6 +5232,24 @@
       "last_seen": "2026-10-24T16:51:30+00:00",
       "active": false,
       "alerted_at": "2026-10-21T18:12:37+00:00"
+    },
+    {
+      "id": "86a60a26cb06a8dd9678",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Addetto/a banco per pasticceria e caffetteria Addetto banco",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-banco-pilastro-enr",
+      "details": "Addetto/a banco per pasticceria e caffetteria Addetto banco€1.300 - 1.600 netti Full time Pasticceria Zarotti Pilastro 25/11/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-29T21:25:41+00:00",
+      "last_seen": "2026-11-29T21:25:41+00:00",
+      "active": false,
+      "alerted_at": null
     },
     {
       "id": "c36d7b275e2a6c99ec35",
@@ -6670,6 +6530,24 @@
       "alerted_at": null
     },
     {
+      "id": "3aec46a5d9a324581f8c",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Aiuto cuoco/a per locale informale Aiuto cuoco",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-cuoco-terni-mjd",
+      "details": "Aiuto cuoco/a per locale informale Aiuto cuoco€1.300 - 1.600 netti Full time ![Image 11](https://restworld-assets.s3.amazonaws.com/acbf0fe19eed4e8c919745145264477a.jpg?w=3840) Poscargano Cibo e ospitalità dal 1890 Terni 25/11/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-29T21:25:41+00:00",
+      "last_seen": "2026-11-29T21:25:41+00:00",
+      "active": false,
+      "alerted_at": null
+    },
+    {
       "id": "7dd6da95f4a400c5e046",
       "source": "Restworld",
       "confidence": "alta",
@@ -6884,6 +6762,24 @@
       "last_seen": "2026-11-12T21:01:28+00:00",
       "active": false,
       "alerted_at": "2026-11-12T21:01:28+00:00"
+    },
+    {
+      "id": "f6957f11cc93e6909177",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Aiuto cuoco/a per resort Aiuto cuoco",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-cuoco-gubbio-kkg",
+      "details": "Aiuto cuoco/a per resort Aiuto cuoco€1.300 - 1.800 netti Full time Tenuta Borgo Santa Cecilia Gubbio 29/11/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-29T21:25:41+00:00",
+      "last_seen": "2026-11-29T21:25:41+00:00",
+      "active": false,
+      "alerted_at": null
     },
     {
       "id": "ea177e998233e1c3722b",
@@ -7406,6 +7302,24 @@
       "last_seen": "2026-10-13T19:56:09+00:00",
       "active": false,
       "alerted_at": "2026-10-12T21:49:40+00:00"
+    },
+    {
+      "id": "2a6d2ea475dea797dae8",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Aiuto cuoco/a per ristorante pizzeria formale Aiuto cuoco",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-cuoco-drezzo-obm",
+      "details": "Aiuto cuoco/a per ristorante pizzeria formale Aiuto cuoco€1.500 - 2.000 netti Full time ![Image 4](https://restworld-assets.s3.amazonaws.com/b6deda01fe24410b8c713973316fdc8a.png?w=3840) Ristorante pizzeria Rossodisera Drezzo 27/11/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-28T21:13:07+00:00",
+      "last_seen": "2026-11-29T21:25:41+00:00",
+      "active": false,
+      "alerted_at": "2026-11-28T21:13:07+00:00"
     },
     {
       "id": "e60d316ce8f9cf0c9739",
@@ -9242,6 +9156,96 @@
       "last_seen": "2026-09-15T13:44:52+00:00",
       "active": false,
       "alerted_at": "2026-09-13T13:40:41+00:00"
+    },
+    {
+      "id": "a0f9fa0580d6984f3976",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per chalet Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-antronapiana-tox",
+      "details": "Cameriere/a per chalet Cameriere€1.400 - 1.600 netti Full time ![Image 3](https://restworld-assets.s3.amazonaws.com/d227303b67f442ffb4962ee416c32b8f_orig.jpg?w=3840) Lo Chalet - da Luca Antronapiana 29/11/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-29T21:25:41+00:00",
+      "last_seen": "2026-11-29T21:25:41+00:00",
+      "active": false,
+      "alerted_at": null
+    },
+    {
+      "id": "bb9b32349b1178760a64",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per locale Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-sora-qok",
+      "details": "Cameriere/a per locale Cameriere€21k RAL Full time Jazz Inn Sora 27/11/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-28T21:13:07+00:00",
+      "last_seen": "2026-11-29T21:25:41+00:00",
+      "active": false,
+      "alerted_at": "2026-11-28T21:13:07+00:00"
+    },
+    {
+      "id": "b3784ae4542ec5246c47",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per locale Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-bergamo-njo",
+      "details": "Cameriere/a per locale Cameriere€1.200 - 1.400 netti Full time Bergamo 28/11/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-29T21:25:41+00:00",
+      "last_seen": "2026-11-29T21:25:41+00:00",
+      "active": false,
+      "alerted_at": null
+    },
+    {
+      "id": "271ed45c9cd2e798df3b",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per ristorante di cucina pugliese Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-roma-zdu",
+      "details": "Cameriere/a per ristorante di cucina pugliese Cameriere€1.650 - 1.750 netti Full time I MASSARI Roma 24/11/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-29T21:25:41+00:00",
+      "last_seen": "2026-11-29T21:25:41+00:00",
+      "active": false,
+      "alerted_at": null
+    },
+    {
+      "id": "9a701d226230c07b990c",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per ristorante e pizzeria Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-dormelletto-sfd",
+      "details": "Cameriere/a per ristorante e pizzeria Cameriere€1.600 netti Full time Pan Pan Dormelletto 29/11/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-11-29T21:25:41+00:00",
+      "last_seen": "2026-11-29T21:25:41+00:00",
+      "active": false,
+      "alerted_at": null
     }
   ]
 }
