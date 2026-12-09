@@ -1,23 +1,80 @@
 {
-  "updated_at": "2026-12-08T03:07:22+00:00",
+  "updated_at": "2026-12-09T00:16:00+00:00",
   "coverage": {
     "Restworld": {
       "status": "público concluído",
-      "checked_at": "2026-12-08T03:07:22+00:00",
-      "found": 7
+      "checked_at": "2026-12-09T00:16:00+00:00",
+      "found": 50
     },
     "Rysto": {
       "status": "público concluído",
-      "checked_at": "2026-12-08T03:07:22+00:00",
+      "checked_at": "2026-12-09T00:16:00+00:00",
       "found": 0
     },
     "RestartGO": {
       "status": "público concluído",
-      "checked_at": "2026-12-08T03:07:22+00:00",
+      "checked_at": "2026-12-09T00:16:00+00:00",
       "found": 0
     }
   },
   "jobs": [
+    {
+      "id": "ab7fd0250a5bd71a1151",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Addetto/a ai piatti caldi per enoteca Addetto ai piatti caldi",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-ai-piatti-caldi-milano-kss",
+      "details": "Addetto/a ai piatti caldi per enoteca Addetto ai piatti caldi€1.600 - 1.800 netti Part time ![Image 9](https://restworld-assets.s3.amazonaws.com/2eba7e248ad8452bab6cbfc7be7911e6.jpg?w=3840) Spargolo - Vini & Cicchetti Milano 06/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-06T21:26:39+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": "2026-12-06T21:26:39+00:00"
+    },
+    {
+      "id": "c2b8eff5e446aa8262e6",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Addetto/a cucina per bar Addetto cucina",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-cucina-cernusco_lombardone-dct",
+      "details": "Addetto/a cucina per bar Addetto cucina€20k - 23k RAL Part time Papeetebar Cernusco Lombardone 06/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-09T00:16:00+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": "2026-12-09T00:16:00+00:00"
+    },
+    {
+      "id": "e58aceab9c9933afb3b6",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Addetto/a cucina per enoteca e ristorante Addetto cucina",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-cucina-milano-grz",
+      "details": "Addetto/a cucina per enoteca e ristorante Addetto cucina€1.205 lordi Part time ![Image 18](https://restworld-assets.s3.amazonaws.com/2eba7e248ad8452bab6cbfc7be7911e6.jpg?w=3840) Spargolo - Vini & Cicchetti Milano 03/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-05T21:26:12+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": "2026-12-05T21:26:12+00:00"
+    },
     {
       "id": "0000b1249389f6099bd1",
       "source": "Restworld",
@@ -33,27 +90,248 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-08T03:07:22+00:00",
-      "last_seen": "2026-12-08T03:07:22+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
       "active": true,
       "alerted_at": "2026-12-08T03:07:22+00:00"
     },
     {
-      "id": "7fb53393c2ae4a2c3184",
+      "id": "f1bb6f439130911f0255",
       "source": "Restworld",
       "confidence": "alta",
-      "title": "Banconista bar per osteria Banconista bar",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-sirmione-nvr",
-      "details": "Banconista bar per osteria Banconista bar€1.700 - 2.100 netti Full time Osteria Almarè Sirmione 07/12/26",
+      "title": "Banconista gelateria per gelateria artigianale Banconista gelateria",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-gelateria-foggia-hlz",
+      "details": "Banconista gelateria per gelateria artigianale Banconista gelateria€800 - 1.200 netti Part time Golà Gelaterie Foggia 05/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-05T21:26:12+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": "2026-12-05T21:26:12+00:00"
+    },
+    {
+      "id": "772df918ef6e07f82219",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per agriturismo Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-cambiago-yob",
+      "details": "Cameriere/a per agriturismo Cameriere€800 - 950 netti Part time ![Image 19](https://restworld-assets.s3.amazonaws.com/12a7b5ce63b04479bf2f67538e981e75_orig.jpg?w=3840) Agriturismo La Torrazza Cambiago 03/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-03T16:01:37+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": "2026-12-05T21:26:12+00:00"
+    },
+    {
+      "id": "3233d2262115cd8f4d64",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per bruschetteria e enoteca Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-bologna-llj",
+      "details": "Cameriere/a per bruschetteria e enoteca Cameriere€1.300 - 1.500 netti Part time Tannino - Bruschette e Vino Bologna 02/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-03T16:01:37+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": "2026-12-09T00:16:00+00:00"
+    },
+    {
+      "id": "be9a633723d715909ceb",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per ristorante e pizzeria Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-genova-rah",
+      "details": "Cameriere/a per ristorante e pizzeria Cameriere€11 netti all'ora Part time Ristorante Le Cantine Di Mattelin Genova 04/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-05T21:26:12+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": "2026-12-09T00:16:00+00:00"
+    },
+    {
+      "id": "24ed842044e4b0fd617e",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Lavapiatti per pizzeria informale Lavapiatti",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-lavapiatti-torino-hha",
+      "details": "Lavapiatti per pizzeria informale Lavapiatti€1.200 - 1.220 lordi Part time ![Image 8](https://restworld-assets.s3.amazonaws.com/a77c5762fe6b4789b57475fe8d872b3b.jpg?w=3840) Mangia Mangia (Torino) Torino 06/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-06T21:26:39+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": "2026-12-06T21:26:39+00:00"
+    },
+    {
+      "id": "9a46f509b62b42a8fde7",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Addetto banco/a per caffetteria e pasticceria Addetto banco",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-banco-torino-bby",
+      "details": "Addetto banco/a per caffetteria e pasticceria Addetto banco€1.300 - 1.600 netti Full time MADRE BAKERY - Traiano Torino 06/12/26",
       "priority": 3,
       "reasons": [
         "sem experiência longa explícita",
         "fonte verificada"
       ],
       "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-08T03:07:22+00:00",
-      "last_seen": "2026-12-08T03:07:22+00:00",
+      "first_seen": "2026-12-06T21:26:39+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
       "active": true,
-      "alerted_at": "2026-12-08T03:07:22+00:00"
+      "alerted_at": "2026-12-06T21:26:39+00:00"
+    },
+    {
+      "id": "bc9926737db93b156943",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Addetto/a caffetteria per locale sul mare Addetto caffetteria",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-caffetteria-marina_di_pisa-gvx",
+      "details": "Addetto/a caffetteria per locale sul mare Addetto caffetteria€1.500 - 1.800 netti Full time Mahalo Food & Drink Marina di Pisa 04/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-05T21:26:12+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": "2026-12-09T00:16:00+00:00"
+    },
+    {
+      "id": "0d3f948e98a9457de8e7",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Addetto/a cucina per osteria di mare Addetto cucina",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-cucina-monopoli-sop",
+      "details": "Addetto/a cucina per osteria di mare Addetto cucina€1.500 - 2.500 netti Full time Ristorante Almarea - Osteria di mare Monopoli 07/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-09T00:16:00+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": null
+    },
+    {
+      "id": "f1484568f9375fe6a99e",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Addetto/a spa per relais &Spa Addetto spa",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-spa-melizzano-vlx",
+      "details": "Addetto/a spa per relais &Spa Addetto spa€13 - 15 netti all'ora Full time ![Image 3](https://restworld-assets.s3.amazonaws.com/f5346d372d684f2b819cef7979387ae9.jpg?w=3840) La Pampa Relais Melizzano 08/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-09T00:16:00+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": null
+    },
+    {
+      "id": "0fcb0296629136b3e208",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Aiuto cuoco/a per hotel Aiuto cuoco",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-cuoco-ziano_di_fiemme-qpg",
+      "details": "Aiuto cuoco/a per hotel Aiuto cuoco€2.200 - 2.300 netti Full time Hotel Nele Ziano di Fiemme 08/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-09T00:16:00+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": null
+    },
+    {
+      "id": "439f5c6a0f117dbcb73f",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Aiuto cuoco/a per locale Aiuto cuoco",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-cuoco-ponte_san_nicolo-qws",
+      "details": "Aiuto cuoco/a per locale Aiuto cuoco€2.000 - 3.500 lordi Full time Flame Padova Ponte San Nicolò 07/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-09T00:16:00+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": null
+    },
+    {
+      "id": "4a5ceb10980a1b3cbb11",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Aiuto cuoco/a per ristorante storico bresciano Aiuto cuoco",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-cuoco-brescia-qnz",
+      "details": "Aiuto cuoco/a per ristorante storico bresciano Aiuto cuoco€1.300 - 1.500 netti Full time La Sosta Brescia 04/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-05T21:26:12+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": null
+    },
+    {
+      "id": "b5ccc1a7bef3c698acee",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Banconista bar per wine bar Banconista bar",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-treviso-cxv",
+      "details": "Banconista bar per wine bar Banconista bar€1.600 - 1.800 netti Full time Cantinetta Venegazzu Treviso 08/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-09T00:16:00+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": null
     },
     {
       "id": "b1b4c2c738ba2bddbd5f",
@@ -69,9 +347,225 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-08T03:07:22+00:00",
-      "last_seen": "2026-12-08T03:07:22+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
       "active": true,
       "alerted_at": "2026-12-08T03:07:22+00:00"
+    },
+    {
+      "id": "7abd437e33677d51e3bf",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per locale di nuova apertura Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-marina_di_pisa-zin",
+      "details": "Cameriere/a per locale di nuova apertura Cameriere€1.500 - 2.000 netti Full time Mahalo Food & Drink Marina di Pisa 04/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-05T21:26:12+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": null
+    },
+    {
+      "id": "f9a63ca46ff1b86a7afd",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per osteria di mare Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-monopoli-bpm",
+      "details": "Cameriere/a per osteria di mare Cameriere€1.500 - 2.000 netti Full time Ristorante Almarea - Osteria di mare Monopoli 07/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-09T00:16:00+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": null
+    },
+    {
+      "id": "1fb546029c61f135329d",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per ristorante stellato Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-torino-hfm",
+      "details": "Cameriere/a per ristorante stellato Cameriere€1.350 - 1.500 netti Full time ![Image 20](https://restworld-assets.s3.amazonaws.com/c991f2dbd26f4d209e0a6d13a7bc3b35.jpg?w=3840) La Limonaia Torino 02/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-03T16:01:37+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": null
+    },
+    {
+      "id": "d841e765cc10e1033c01",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per wine bar bistrot Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-milano-sam",
+      "details": "Cameriere/a per wine bar bistrot Cameriere€1.300 - 1.600 netti Full time Vinodromo Milano 04/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-09T00:16:00+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": null
+    },
+    {
+      "id": "b8b4ea8b075980d92596",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Commis di sala per caffetteria e bistrot Commis di sala",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-commis-di-sala-roma-pbe",
+      "details": "Commis di sala per caffetteria e bistrot Commis di sala€1.200 - 1.350 netti Full time Mister TAMO Roma 04/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-09T00:16:00+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": null
+    },
+    {
+      "id": "cdb4e39f71ae921d7668",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Commis di sala per ristorante e hotel sulle Dolomiti in Alta Badia Commis di sala",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-commis-di-sala-badia-oyz",
+      "details": "Commis di sala per ristorante e hotel sulle Dolomiti in Alta Badia Commis di sala€1.800 - 2.100 netti Full time ![Image 7](https://restworld-assets.s3.amazonaws.com/cb266fbf1d8e464291717ce046c84bdc.jpg?w=3840) Ustaria Posta Badia 07/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-09T00:16:00+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": null
+    },
+    {
+      "id": "e50e58f559bf9f2f24a1",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Commis di sala per ristorante formale Commis di sala",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-commis-di-sala-roma-jah",
+      "details": "Commis di sala per ristorante formale Commis di sala€21k - 22k RAL Full time ![Image 4](https://restworld-assets.s3.amazonaws.com/dc356786df3947049c3534aeb00394d6.jpg?w=3840) La Ménagère Roma 08/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-09T00:16:00+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": null
+    },
+    {
+      "id": "d3c17ab4acb7d025ffca",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Lavapiatti per osteria Lavapiatti",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-lavapiatti-roma-bva",
+      "details": "Lavapiatti per osteria Lavapiatti€450 - 900 netti Full time L'Osteria della Trippa Roma 03/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-09T00:16:00+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": null
+    },
+    {
+      "id": "c47757be92de04af4353",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Pizzaiolo/a per pizzeria informale Pizzaiolo",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-pizzaiolo-torino-bqq",
+      "details": "Pizzaiolo/a per pizzeria informale Pizzaiolo€1.500 - 1.600 netti Full time ![Image 11](https://restworld-assets.s3.amazonaws.com/a77c5762fe6b4789b57475fe8d872b3b.jpg?w=3840) Mangia Mangia (Torino) Torino 06/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-09T00:16:00+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": null
+    },
+    {
+      "id": "52dab0848b3fafde139b",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Receptionist per hotel 4 stelle Receptionist",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-receptionist-riccione-mia",
+      "details": "Receptionist per hotel 4 stelle Receptionist€1.300 - 1.400 netti Full time ![Image 15](https://restworld-assets.s3.amazonaws.com/8e1eab1d67204f05b6fe4a024f3b3230.png?w=3840) Hotel Dory Riccione 05/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-09T00:16:00+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": null
+    },
+    {
+      "id": "c153fbf611e2a6c3e563",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Receptionist per hotel 5 stelle Receptionist",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-receptionist-roma-muj",
+      "details": "Receptionist per hotel 5 stelle Receptionist€24k - 28k RAL Full time Roma Luxus Hotel Roma 08/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-09T00:16:00+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": null
+    },
+    {
+      "id": "906052d68ac4a4903748",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Runner per ristorante d'albergo Runner",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-runner-renon-mln",
+      "details": "Runner per ristorante d'albergo Runner€1.600 - 1.800 netti Full time ![Image 16](https://restworld-assets.s3.amazonaws.com/d903414cee104ad39f0e4e11b07c168a.jpg?w=3840) Schartner Alm Campingplatz Renon 05/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-09T00:16:00+00:00",
+      "last_seen": "2026-12-09T00:16:00+00:00",
+      "active": true,
+      "alerted_at": null
     },
     {
       "id": "12a1f006d4fe2d36b8c6",
@@ -739,25 +1233,6 @@
       "alerted_at": "2026-10-20T18:04:45+00:00"
     },
     {
-      "id": "ab7fd0250a5bd71a1151",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Addetto/a ai piatti caldi per enoteca Addetto ai piatti caldi",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-ai-piatti-caldi-milano-kss",
-      "details": "Addetto/a ai piatti caldi per enoteca Addetto ai piatti caldi€1.600 - 1.800 netti Part time ![Image 6](https://restworld-assets.s3.amazonaws.com/2eba7e248ad8452bab6cbfc7be7911e6.jpg?w=3840) Spargolo - Vini & Cicchetti Milano 06/12/26",
-      "priority": 6,
-      "reasons": [
-        "temporário/part-time",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-06T21:26:39+00:00",
-      "last_seen": "2026-12-06T21:26:39+00:00",
-      "active": false,
-      "alerted_at": "2026-12-06T21:26:39+00:00"
-    },
-    {
       "id": "29685f2d53366c844f20",
       "source": "Restworld",
       "confidence": "alta",
@@ -1079,25 +1554,6 @@
       "last_seen": "2026-10-29T19:08:44+00:00",
       "active": false,
       "alerted_at": "2026-10-28T19:01:51+00:00"
-    },
-    {
-      "id": "e58aceab9c9933afb3b6",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Addetto/a cucina per enoteca e ristorante Addetto cucina",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-cucina-milano-grz",
-      "details": "Addetto/a cucina per enoteca e ristorante Addetto cucina€1.205 lordi Part time ![Image 7](https://restworld-assets.s3.amazonaws.com/2eba7e248ad8452bab6cbfc7be7911e6.jpg?w=3840) Spargolo - Vini & Cicchetti Milano 03/12/26",
-      "priority": 6,
-      "reasons": [
-        "temporário/part-time",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-05T21:26:12+00:00",
-      "last_seen": "2026-12-05T21:26:12+00:00",
-      "active": false,
-      "alerted_at": "2026-12-05T21:26:12+00:00"
     },
     {
       "id": "793f1c1bce8a93832206",
@@ -2392,25 +2848,6 @@
       "alerted_at": "2026-09-22T13:44:27+00:00"
     },
     {
-      "id": "f1bb6f439130911f0255",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Banconista gelateria per gelateria artigianale Banconista gelateria",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-gelateria-foggia-hlz",
-      "details": "Banconista gelateria per gelateria artigianale Banconista gelateria€800 - 1.200 netti Part time Golà Gelaterie Foggia 04/12/26",
-      "priority": 6,
-      "reasons": [
-        "temporário/part-time",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-05T21:26:12+00:00",
-      "last_seen": "2026-12-05T21:26:12+00:00",
-      "active": false,
-      "alerted_at": "2026-12-05T21:26:12+00:00"
-    },
-    {
       "id": "de5958058345a2d0f4e5",
       "source": "Restworld",
       "confidence": "alta",
@@ -2620,25 +3057,6 @@
       "alerted_at": "2026-09-01T13:43:34+00:00"
     },
     {
-      "id": "772df918ef6e07f82219",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per agriturismo Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-cambiago-yob",
-      "details": "Cameriere/a per agriturismo Cameriere€800 - 950 netti Part time ![Image 8](https://restworld-assets.s3.amazonaws.com/12a7b5ce63b04479bf2f67538e981e75_orig.jpg?w=3840) Agriturismo La Torrazza Cambiago 03/12/26",
-      "priority": 6,
-      "reasons": [
-        "temporário/part-time",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-03T16:01:37+00:00",
-      "last_seen": "2026-12-05T21:26:12+00:00",
-      "active": false,
-      "alerted_at": "2026-12-05T21:26:12+00:00"
-    },
-    {
       "id": "4c39ed53f58b1d05597c",
       "source": "Restworld",
       "confidence": "alta",
@@ -2846,25 +3264,6 @@
       "last_seen": "2026-09-10T13:43:26+00:00",
       "active": false,
       "alerted_at": "2026-09-08T13:45:17+00:00"
-    },
-    {
-      "id": "3233d2262115cd8f4d64",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per bruschetteria e enoteca Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-bologna-llj",
-      "details": "Cameriere/a per bruschetteria e enoteca Cameriere€1.300 - 1.500 netti Part time Tannino - Bruschette e Vino Bologna 02/12/26",
-      "priority": 6,
-      "reasons": [
-        "temporário/part-time",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-03T16:01:37+00:00",
-      "last_seen": "2026-12-05T21:26:12+00:00",
-      "active": false,
-      "alerted_at": null
     },
     {
       "id": "2c0608d8b75eb99d6457",
@@ -3912,25 +4311,6 @@
       "alerted_at": null
     },
     {
-      "id": "be9a633723d715909ceb",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per ristorante e pizzeria Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-genova-rah",
-      "details": "Cameriere/a per ristorante e pizzeria Cameriere€11 netti all'ora Part time Ristorante Le Cantine Di Mattelin Genova 04/12/26",
-      "priority": 6,
-      "reasons": [
-        "temporário/part-time",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-05T21:26:12+00:00",
-      "last_seen": "2026-12-05T21:26:12+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
       "id": "19565b9d0c9b624c9667",
       "source": "Restworld",
       "confidence": "alta",
@@ -4368,25 +4748,6 @@
       "alerted_at": null
     },
     {
-      "id": "24ed842044e4b0fd617e",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Lavapiatti per pizzeria informale Lavapiatti",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-lavapiatti-torino-hha",
-      "details": "Lavapiatti per pizzeria informale Lavapiatti€1.200 - 1.220 lordi Part time ![Image 5](https://restworld-assets.s3.amazonaws.com/a77c5762fe6b4789b57475fe8d872b3b.jpg?w=3840) Mangia Mangia (Torino)Torino 06/12/26",
-      "priority": 6,
-      "reasons": [
-        "temporário/part-time",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-06T21:26:39+00:00",
-      "last_seen": "2026-12-06T21:26:39+00:00",
-      "active": false,
-      "alerted_at": "2026-12-06T21:26:39+00:00"
-    },
-    {
       "id": "a79e6b9438a97c67ff7d",
       "source": "Restworld",
       "confidence": "alta",
@@ -4760,24 +5121,6 @@
       "last_seen": "2026-11-13T20:37:15+00:00",
       "active": false,
       "alerted_at": "2026-10-30T18:46:42+00:00"
-    },
-    {
-      "id": "9a46f509b62b42a8fde7",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Addetto banco/a per caffetteria e pasticceria Addetto banco",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-banco-torino-bby",
-      "details": "Addetto banco/a per caffetteria e pasticceria Addetto banco€1.300 - 1.600 netti Full time MADRE BAKERY - Traiano Torino 06/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-06T21:26:39+00:00",
-      "last_seen": "2026-12-06T21:26:39+00:00",
-      "active": false,
-      "alerted_at": "2026-12-06T21:26:39+00:00"
     },
     {
       "id": "48696c8ebee9392b4baf",
@@ -5804,24 +6147,6 @@
       "last_seen": "2026-09-30T18:31:42+00:00",
       "active": false,
       "alerted_at": "2026-09-30T18:31:42+00:00"
-    },
-    {
-      "id": "bc9926737db93b156943",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Addetto/a caffetteria per locale sul mare Addetto caffetteria",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-caffetteria-marina_di_pisa-gvx",
-      "details": "Addetto/a caffetteria per locale sul mare Addetto caffetteria€1.500 - 1.800 netti Full time Mahalo Food & Drink Marina di Pisa 04/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-05T21:26:12+00:00",
-      "last_seen": "2026-12-05T21:26:12+00:00",
-      "active": false,
-      "alerted_at": null
     },
     {
       "id": "3a9e4146e2c7166220da",
@@ -7786,24 +8111,6 @@
       "alerted_at": null
     },
     {
-      "id": "4a5ceb10980a1b3cbb11",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Aiuto cuoco/a per ristorante storico bresciano Aiuto cuoco",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-cuoco-brescia-qnz",
-      "details": "Aiuto cuoco/a per ristorante storico bresciano Aiuto cuoco€1.300 - 1.500 netti Full time La Sosta Brescia 04/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-05T21:26:12+00:00",
-      "last_seen": "2026-12-05T21:26:12+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
       "id": "8dafb9804ebbdebc0586",
       "source": "Restworld",
       "confidence": "alta",
@@ -8884,6 +9191,24 @@
       "alerted_at": "2026-09-11T13:44:12+00:00"
     },
     {
+      "id": "7fb53393c2ae4a2c3184",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Banconista bar per osteria Banconista bar",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-sirmione-nvr",
+      "details": "Banconista bar per osteria Banconista bar€1.700 - 2.100 netti Full time Osteria Almarè Sirmione 07/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-08T03:07:22+00:00",
+      "last_seen": "2026-12-08T03:07:22+00:00",
+      "active": false,
+      "alerted_at": "2026-12-08T03:07:22+00:00"
+    },
+    {
       "id": "1ca37568272452408576",
       "source": "Restworld",
       "confidence": "alta",
@@ -8936,330 +9261,6 @@
       "last_seen": "2026-10-27T18:51:57+00:00",
       "active": false,
       "alerted_at": "2026-10-25T17:10:45+00:00"
-    },
-    {
-      "id": "12100161097f368c81ac",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Banconista bar per pasticceria Banconista bar",
-      "url": "http://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-roma-hno",
-      "details": "Banconista bar per pasticceria Banconista bar€1.400 - 1.700 netti Full time Pasticceria Walter Musco Roma 15/10/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-10-15T17:51:03+00:00",
-      "last_seen": "2026-10-19T19:25:52+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "6ebce54fba776b25842a",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Banconista bar per pasticceria Banconista bar",
-      "url": "http://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-milano-vir",
-      "details": "Banconista bar per pasticceria Banconista bar€1400-1700 Full time Marotin Milano 05/10/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-10-05T21:17:27+00:00",
-      "last_seen": "2026-10-06T19:00:09+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "3ad88b551212e1b47d72",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Banconista bar per ristorante pizzeria e pasticceria Banconista bar",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-samarate-gje",
-      "details": "Banconista bar per ristorante pizzeria e pasticceria Banconista bar€1.400 - 1.800 netti Full time Luxale Coffe Living Food - Ristorante Pizzeria-pasticceria Samarate 10/11/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-10T20:33:41+00:00",
-      "last_seen": "2026-11-10T20:33:41+00:00",
-      "active": false,
-      "alerted_at": "2026-11-10T20:33:41+00:00"
-    },
-    {
-      "id": "cb8158f83d75aaf3a7c4",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Banconista bar per sfizioteca Cameriere",
-      "url": "http://www.restworld.it/posizione/offerta-di-lavoro-cameriere-milano-tli",
-      "details": "Banconista bar per sfizioteca Cameriere€1300-1600 Full time (40 ore settimanali) Putea-Sfizioteca Salentina Milano 02/09/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-09-03T13:43:25+00:00",
-      "last_seen": "2026-09-06T13:40:41+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "31e5c9e4e63484e514b3",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Banconista bar per street food e pizzeria Banconista bar",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-foiano_della_chiana-wrw",
-      "details": "Banconista bar per street food e pizzeria Banconista bar€1.300 netti Full time Michele express Foiano della Chiana 06/11/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-06T20:02:14+00:00",
-      "last_seen": "2026-11-07T18:13:12+00:00",
-      "active": false,
-      "alerted_at": "2026-11-06T20:02:14+00:00"
-    },
-    {
-      "id": "55fa1428d446a9f0f48a",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Banconista bar per wine bar Banconista bar",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-arabba-rva",
-      "details": "Banconista bar per wine bar Banconista bar€1.600 - 1.700 netti Full time Wine Bar Heidi Arabba 21/11/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-11-21T20:12:43+00:00",
-      "last_seen": "2026-11-21T20:12:43+00:00",
-      "active": false,
-      "alerted_at": "2026-11-21T20:12:43+00:00"
-    },
-    {
-      "id": "4084c1ab7004bc5dcd49",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Banconista bar per wine bar Banconista bar",
-      "url": "http://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-treviso-iga",
-      "details": "Banconista bar per wine bar Banconista bar€1.600 - 1.800 netti Full time Cantinetta Venegazzu Treviso 23/10/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-10-23T17:56:05+00:00",
-      "last_seen": "2026-10-27T18:51:57+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "27f6b6eaab5b3f6198f6",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Banconista bar per wine bar Banconista bar",
-      "url": "http://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-arabba-dfe",
-      "details": "Banconista bar per wine bar Banconista bar€1700-1800 Full time Wine Bar Heidi Arabba 11/09/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-09-11T13:44:12+00:00",
-      "last_seen": "2026-09-11T13:44:12+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "ce66d920b9583c226377",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Banconista bar per wine bar Banconista bar",
-      "url": "http://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-arabba-ats",
-      "details": "Banconista bar per wine bar Banconista bar€1700-1800 Full time Wine Bar Heidi Arabba 09/09/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-09-09T13:45:37+00:00",
-      "last_seen": "2026-09-10T13:43:26+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "2053e0d0ecafba10bb56",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Banconista bar/a per bar Banconista bar",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-valtournenche-awg",
-      "details": "Banconista bar/a per bar Banconista bar€1.800 netti Full time Ristorante Bar Cime Bianche Laghi Valtournenche 29/10/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-10-31T17:52:35+00:00",
-      "last_seen": "2026-10-31T17:52:35+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "40912888a7e3ac8bba0b",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a ai piani per hotel Cameriere ai piani",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-ai-piani-cogne-gmt",
-      "details": "Cameriere/a ai piani per hotel Cameriere ai piani€1.400 - 1.600 netti Full time Hotel du Grand Paradis - 1899 Auberge Boutique Cogne 05/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-05T21:26:12+00:00",
-      "last_seen": "2026-12-05T21:26:12+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "7abd437e33677d51e3bf",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per locale di nuova apertura Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-marina_di_pisa-zin",
-      "details": "Cameriere/a per locale di nuova apertura Cameriere€1.500 - 2.000 netti Full time Mahalo Food & Drink Marina di Pisa 04/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-05T21:26:12+00:00",
-      "last_seen": "2026-12-05T21:26:12+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "c2f2037f1989506f448f",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per noto locale TORINO centro Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-torino-xkk",
-      "details": "Cameriere/a per noto locale TORINO centro Cameriere€1.400 - 1.600 netti Full time ![Image 13](https://restworld-assets.s3.amazonaws.com/1dd3b2649986452faacdca73182eb4e8_orig.jpg?w=3840) Magno Carlina Torino 01/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-02T11:56:51+00:00",
-      "last_seen": "2026-12-05T21:26:12+00:00",
-      "active": false,
-      "alerted_at": "2026-12-02T11:56:51+00:00"
-    },
-    {
-      "id": "3bd48b06bd553f30e374",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per osteria di pesce Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-sirmione-dor",
-      "details": "Cameriere/a per osteria di pesce Cameriere€1.800 - 2.200 netti Full time Osteria Almarè Sirmione 06/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-06T21:26:39+00:00",
-      "last_seen": "2026-12-06T21:26:39+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "2cbfa54ea6aeda397828",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per pizzeria Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-fermo-ckv",
-      "details": "Cameriere/a per pizzeria Cameriere€1.300 - 1.600 netti Full time Fermo 30/11/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-03T16:01:37+00:00",
-      "last_seen": "2026-12-05T21:26:12+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "1fb546029c61f135329d",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per ristorante stellato Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-torino-hfm",
-      "details": "Cameriere/a per ristorante stellato Cameriere€1.350 - 1.500 netti Full time ![Image 9](https://restworld-assets.s3.amazonaws.com/c991f2dbd26f4d209e0a6d13a7bc3b35.jpg?w=3840) La Limonaia Torino 02/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-03T16:01:37+00:00",
-      "last_seen": "2026-12-05T21:26:12+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "dbbae90dc8cf08a5be52",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per steak house Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-roma-chd",
-      "details": "Cameriere/a per steak house Cameriere€1.400 - 1.700 netti Full time Domusteak - Racconti di carne Roma 02/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-03T16:01:37+00:00",
-      "last_seen": "2026-12-05T21:26:12+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "6acbaa9c7c9d3491f3e0",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per trattoria selezionata Michelin Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-torino-dis",
-      "details": "Cameriere/a per trattoria selezionata Michelin Cameriere€1.300 - 1.500 netti Full time ![Image 11](https://restworld-assets.s3.amazonaws.com/8bef5dfc019145c18fe8b110c45bf29f.jpg?w=3840) Trattoria Almondo Torino 02/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-03T16:01:37+00:00",
-      "last_seen": "2026-12-05T21:26:12+00:00",
-      "active": false,
-      "alerted_at": null
     }
   ]
 }
