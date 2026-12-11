@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-10T04:27:06+00:00",
+  "updated_at": "2026-12-11T06:44:55+00:00",
   "coverage": {
     "Restworld": {
       "status": "público concluído",
-      "checked_at": "2026-12-10T04:27:06+00:00",
+      "checked_at": "2026-12-11T06:44:55+00:00",
       "found": 7
     },
     "Rysto": {
       "status": "público concluído",
-      "checked_at": "2026-12-10T04:27:06+00:00",
+      "checked_at": "2026-12-11T06:44:55+00:00",
       "found": 0
     },
     "RestartGO": {
       "status": "público concluído",
-      "checked_at": "2026-12-10T04:27:06+00:00",
+      "checked_at": "2026-12-11T06:44:55+00:00",
       "found": 0
     }
   },
   "jobs": [
     {
-      "id": "febda714d25a89b7d09d",
+      "id": "3b37cb05bdaa86541337",
       "source": "Restworld",
       "confidence": "alta",
-      "title": "Addetto/a caffetteria per bakery Addetto caffetteria",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-caffetteria-milano-pml?from=list",
-      "details": "Addetto/a caffetteria per bakery Addetto caffetteria€1.300 - 1.500 netti Part time Di Pinto’s Bakery Milano 09/12/26",
+      "title": "Cameriere/a per locale brunch Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-torino-zig?from=list",
+      "details": "Cameriere/a per locale brunch Cameriere€1.200 - 1.291 netti Part time Avocuddle Café | Brunch Torino Torino 10/12/26",
       "priority": 6,
       "reasons": [
         "temporário/part-time",
@@ -32,28 +32,83 @@
         "fonte verificada"
       ],
       "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-10T04:27:06+00:00",
-      "last_seen": "2026-12-10T04:27:06+00:00",
+      "first_seen": "2026-12-11T06:44:55+00:00",
+      "last_seen": "2026-12-11T06:44:55+00:00",
       "active": true,
-      "alerted_at": "2026-12-10T04:27:06+00:00"
+      "alerted_at": "2026-12-11T06:44:55+00:00"
     },
     {
-      "id": "84ef6090a44eb557e935",
+      "id": "ae7eb20b59901f69d38d",
       "source": "Restworld",
       "confidence": "alta",
-      "title": "Aiuto cuoco/a per bistrot e pub Aiuto cuoco",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-cuoco-milano-qgy?from=list",
-      "details": "Aiuto cuoco/a per bistrot e pub Aiuto cuoco€1.500 netti Full time ![Image 6](https://restworld-assets.s3.amazonaws.com/07dcdc5b580449c3ba567feeb102acfd_orig.jpg?w=3840) HUG Milano 09/12/26",
+      "title": "Cameriere/a per ristorante Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-genova-vfg?from=list",
+      "details": "Cameriere/a per ristorante Cameriere€1.259 - 1.400 netti Part time Trattoria Gianna by Bambi La Mia Cucina Genova 10/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-11T06:44:55+00:00",
+      "last_seen": "2026-12-11T06:44:55+00:00",
+      "active": true,
+      "alerted_at": "2026-12-11T06:44:55+00:00"
+    },
+    {
+      "id": "9bb354063b2cfc539ebb",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Addetto/a caffetteria per bar gelateria e tavola calda Addetto caffetteria",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-caffetteria-pergine_valsugana-qwj?from=list",
+      "details": "Addetto/a caffetteria per bar gelateria e tavola calda Addetto caffetteria€1.500 - 1.700 netti Full time ![Image 3](https://restworld-assets.s3.amazonaws.com/e038944a17b24eef9758f6b151fa5a72.jpg?w=3840) Cafè L'incontro Pergine Valsugana 10/12/26",
       "priority": 3,
       "reasons": [
         "sem experiência longa explícita",
         "fonte verificada"
       ],
       "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-10T04:27:06+00:00",
-      "last_seen": "2026-12-10T04:27:06+00:00",
+      "first_seen": "2026-12-11T06:44:55+00:00",
+      "last_seen": "2026-12-11T06:44:55+00:00",
       "active": true,
-      "alerted_at": "2026-12-10T04:27:06+00:00"
+      "alerted_at": "2026-12-11T06:44:55+00:00"
+    },
+    {
+      "id": "4456b9350b2307a6463f",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Aiuto cuoco/a per bistrot informale MARZIALI 1922 Aiuto cuoco",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-cuoco-roma-wyb?from=list",
+      "details": "Aiuto cuoco/a per bistrot informale MARZIALI 1922 Aiuto cuoco€1.600 - 1.800 netti Full time ![Image 2](https://restworld-assets.s3.amazonaws.com/e91371c89f704b36ac7060de15d839fa.jpg?w=3840) Marziali 1922 Roma 10/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-11T06:44:55+00:00",
+      "last_seen": "2026-12-11T06:44:55+00:00",
+      "active": true,
+      "alerted_at": "2026-12-11T06:44:55+00:00"
+    },
+    {
+      "id": "d48d56e479250a4e1cbd",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Banconista bar per bistrot informale Banconista bar",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-roma-gyd?from=list",
+      "details": "Banconista bar per bistrot informale Banconista bar€1.400 - 1.700 netti Full time ![Image 1](https://restworld-assets.s3.amazonaws.com/e91371c89f704b36ac7060de15d839fa.jpg?w=3840) Marziali 1922 Roma 10/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-11T06:44:55+00:00",
+      "last_seen": "2026-12-11T06:44:55+00:00",
+      "active": true,
+      "alerted_at": null
     },
     {
       "id": "12a1f006d4fe2d36b8c6",
@@ -928,6 +983,25 @@
       "last_seen": "2026-10-29T19:08:44+00:00",
       "active": false,
       "alerted_at": "2026-10-28T19:01:51+00:00"
+    },
+    {
+      "id": "febda714d25a89b7d09d",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Addetto/a caffetteria per bakery Addetto caffetteria",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-caffetteria-milano-pml?from=list",
+      "details": "Addetto/a caffetteria per bakery Addetto caffetteria€1.300 - 1.500 netti Part time Di Pinto’s Bakery Milano 09/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-10T04:27:06+00:00",
+      "last_seen": "2026-12-10T04:27:06+00:00",
+      "active": false,
+      "alerted_at": "2026-12-10T04:27:06+00:00"
     },
     {
       "id": "8235535910d029533656",
@@ -6564,6 +6638,24 @@
       "alerted_at": null
     },
     {
+      "id": "84ef6090a44eb557e935",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Aiuto cuoco/a per bistrot e pub Aiuto cuoco",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-cuoco-milano-qgy?from=list",
+      "details": "Aiuto cuoco/a per bistrot e pub Aiuto cuoco€1.500 netti Full time ![Image 6](https://restworld-assets.s3.amazonaws.com/07dcdc5b580449c3ba567feeb102acfd_orig.jpg?w=3840) HUG Milano 09/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-10T04:27:06+00:00",
+      "last_seen": "2026-12-10T04:27:06+00:00",
+      "active": false,
+      "alerted_at": "2026-12-10T04:27:06+00:00"
+    },
+    {
       "id": "ab38ce7172572edcba58",
       "source": "Restworld",
       "confidence": "alta",
@@ -9162,96 +9254,6 @@
       "title": "Commis di sala per caffetteria e bistrot Commis di sala",
       "url": "https://www.restworld.it/posizione/offerta-di-lavoro-commis-di-sala-roma-pbe",
       "details": "Commis di sala per caffetteria e bistrot Commis di sala€1.200 - 1.350 netti Full time Mister TAMO Roma 04/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-09T00:16:00+00:00",
-      "last_seen": "2026-12-09T00:16:00+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "cdb4e39f71ae921d7668",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Commis di sala per ristorante e hotel sulle Dolomiti in Alta Badia Commis di sala",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-commis-di-sala-badia-oyz",
-      "details": "Commis di sala per ristorante e hotel sulle Dolomiti in Alta Badia Commis di sala€1.800 - 2.100 netti Full time ![Image 7](https://restworld-assets.s3.amazonaws.com/cb266fbf1d8e464291717ce046c84bdc.jpg?w=3840) Ustaria Posta Badia 07/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-09T00:16:00+00:00",
-      "last_seen": "2026-12-09T00:16:00+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "e50e58f559bf9f2f24a1",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Commis di sala per ristorante formale Commis di sala",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-commis-di-sala-roma-jah",
-      "details": "Commis di sala per ristorante formale Commis di sala€21k - 22k RAL Full time ![Image 4](https://restworld-assets.s3.amazonaws.com/dc356786df3947049c3534aeb00394d6.jpg?w=3840) La Ménagère Roma 08/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-09T00:16:00+00:00",
-      "last_seen": "2026-12-09T00:16:00+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "d3c17ab4acb7d025ffca",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Lavapiatti per osteria Lavapiatti",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-lavapiatti-roma-bva",
-      "details": "Lavapiatti per osteria Lavapiatti€450 - 900 netti Full time L'Osteria della Trippa Roma 03/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-09T00:16:00+00:00",
-      "last_seen": "2026-12-09T00:16:00+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "c47757be92de04af4353",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Pizzaiolo/a per pizzeria informale Pizzaiolo",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-pizzaiolo-torino-bqq",
-      "details": "Pizzaiolo/a per pizzeria informale Pizzaiolo€1.500 - 1.600 netti Full time ![Image 11](https://restworld-assets.s3.amazonaws.com/a77c5762fe6b4789b57475fe8d872b3b.jpg?w=3840) Mangia Mangia (Torino) Torino 06/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-09T00:16:00+00:00",
-      "last_seen": "2026-12-09T00:16:00+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "52dab0848b3fafde139b",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Receptionist per hotel 4 stelle Receptionist",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-receptionist-riccione-mia",
-      "details": "Receptionist per hotel 4 stelle Receptionist€1.300 - 1.400 netti Full time ![Image 15](https://restworld-assets.s3.amazonaws.com/8e1eab1d67204f05b6fe4a024f3b3230.png?w=3840) Hotel Dory Riccione 05/12/26",
       "priority": 3,
       "reasons": [
         "sem experiência longa explícita",
