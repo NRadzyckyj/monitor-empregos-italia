@@ -1,115 +1,23 @@
 {
-  "updated_at": "2026-12-11T06:44:55+00:00",
+  "updated_at": "2026-12-12T06:42:34+00:00",
   "coverage": {
     "Restworld": {
-      "status": "público concluído",
-      "checked_at": "2026-12-11T06:44:55+00:00",
-      "found": 7
+      "status": "falhou",
+      "checked_at": "2026-12-12T06:42:34+00:00",
+      "detail": "HTTP Error 401: Unauthorized"
     },
     "Rysto": {
-      "status": "público concluído",
-      "checked_at": "2026-12-11T06:44:55+00:00",
-      "found": 0
+      "status": "falhou",
+      "checked_at": "2026-12-12T06:42:34+00:00",
+      "detail": "HTTP Error 401: Unauthorized"
     },
     "RestartGO": {
-      "status": "público concluído",
-      "checked_at": "2026-12-11T06:44:55+00:00",
-      "found": 0
+      "status": "falhou",
+      "checked_at": "2026-12-12T06:42:34+00:00",
+      "detail": "HTTP Error 401: Unauthorized"
     }
   },
   "jobs": [
-    {
-      "id": "3b37cb05bdaa86541337",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per locale brunch Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-torino-zig?from=list",
-      "details": "Cameriere/a per locale brunch Cameriere€1.200 - 1.291 netti Part time Avocuddle Café | Brunch Torino Torino 10/12/26",
-      "priority": 6,
-      "reasons": [
-        "temporário/part-time",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-11T06:44:55+00:00",
-      "last_seen": "2026-12-11T06:44:55+00:00",
-      "active": true,
-      "alerted_at": "2026-12-11T06:44:55+00:00"
-    },
-    {
-      "id": "ae7eb20b59901f69d38d",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per ristorante Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-genova-vfg?from=list",
-      "details": "Cameriere/a per ristorante Cameriere€1.259 - 1.400 netti Part time Trattoria Gianna by Bambi La Mia Cucina Genova 10/12/26",
-      "priority": 6,
-      "reasons": [
-        "temporário/part-time",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-11T06:44:55+00:00",
-      "last_seen": "2026-12-11T06:44:55+00:00",
-      "active": true,
-      "alerted_at": "2026-12-11T06:44:55+00:00"
-    },
-    {
-      "id": "9bb354063b2cfc539ebb",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Addetto/a caffetteria per bar gelateria e tavola calda Addetto caffetteria",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-caffetteria-pergine_valsugana-qwj?from=list",
-      "details": "Addetto/a caffetteria per bar gelateria e tavola calda Addetto caffetteria€1.500 - 1.700 netti Full time ![Image 3](https://restworld-assets.s3.amazonaws.com/e038944a17b24eef9758f6b151fa5a72.jpg?w=3840) Cafè L'incontro Pergine Valsugana 10/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-11T06:44:55+00:00",
-      "last_seen": "2026-12-11T06:44:55+00:00",
-      "active": true,
-      "alerted_at": "2026-12-11T06:44:55+00:00"
-    },
-    {
-      "id": "4456b9350b2307a6463f",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Aiuto cuoco/a per bistrot informale MARZIALI 1922 Aiuto cuoco",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-cuoco-roma-wyb?from=list",
-      "details": "Aiuto cuoco/a per bistrot informale MARZIALI 1922 Aiuto cuoco€1.600 - 1.800 netti Full time ![Image 2](https://restworld-assets.s3.amazonaws.com/e91371c89f704b36ac7060de15d839fa.jpg?w=3840) Marziali 1922 Roma 10/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-11T06:44:55+00:00",
-      "last_seen": "2026-12-11T06:44:55+00:00",
-      "active": true,
-      "alerted_at": "2026-12-11T06:44:55+00:00"
-    },
-    {
-      "id": "d48d56e479250a4e1cbd",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Banconista bar per bistrot informale Banconista bar",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-roma-gyd?from=list",
-      "details": "Banconista bar per bistrot informale Banconista bar€1.400 - 1.700 netti Full time ![Image 1](https://restworld-assets.s3.amazonaws.com/e91371c89f704b36ac7060de15d839fa.jpg?w=3840) Marziali 1922 Roma 10/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-11T06:44:55+00:00",
-      "last_seen": "2026-12-11T06:44:55+00:00",
-      "active": true,
-      "alerted_at": null
-    },
     {
       "id": "12a1f006d4fe2d36b8c6",
       "source": "Restworld",
@@ -3265,6 +3173,25 @@
       "alerted_at": "2026-09-18T13:42:58+00:00"
     },
     {
+      "id": "3b37cb05bdaa86541337",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per locale brunch Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-torino-zig?from=list",
+      "details": "Cameriere/a per locale brunch Cameriere€1.200 - 1.291 netti Part time Avocuddle Café | Brunch Torino Torino 10/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-11T06:44:55+00:00",
+      "last_seen": "2026-12-11T06:44:55+00:00",
+      "active": false,
+      "alerted_at": "2026-12-11T06:44:55+00:00"
+    },
+    {
       "id": "02bf830076fd3c4aac20",
       "source": "Restworld",
       "confidence": "alta",
@@ -3795,6 +3722,25 @@
       "last_seen": "2026-09-01T13:43:34+00:00",
       "active": false,
       "alerted_at": null
+    },
+    {
+      "id": "ae7eb20b59901f69d38d",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per ristorante Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-genova-vfg?from=list",
+      "details": "Cameriere/a per ristorante Cameriere€1.259 - 1.400 netti Part time Trattoria Gianna by Bambi La Mia Cucina Genova 10/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-11T06:44:55+00:00",
+      "last_seen": "2026-12-11T06:44:55+00:00",
+      "active": false,
+      "alerted_at": "2026-12-11T06:44:55+00:00"
     },
     {
       "id": "0ec3ce1244b3df6ca8e6",
@@ -5738,6 +5684,24 @@
       "alerted_at": null
     },
     {
+      "id": "9bb354063b2cfc539ebb",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Addetto/a caffetteria per bar gelateria e tavola calda Addetto caffetteria",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-caffetteria-pergine_valsugana-qwj?from=list",
+      "details": "Addetto/a caffetteria per bar gelateria e tavola calda Addetto caffetteria€1.500 - 1.700 netti Full time ![Image 3](https://restworld-assets.s3.amazonaws.com/e038944a17b24eef9758f6b151fa5a72.jpg?w=3840) Cafè L'incontro Pergine Valsugana 10/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-11T06:44:55+00:00",
+      "last_seen": "2026-12-11T06:44:55+00:00",
+      "active": false,
+      "alerted_at": "2026-12-11T06:44:55+00:00"
+    },
+    {
       "id": "628c4c8f57944404ae56",
       "source": "Restworld",
       "confidence": "alta",
@@ -6672,6 +6636,24 @@
       "last_seen": "2026-11-05T20:46:29+00:00",
       "active": false,
       "alerted_at": null
+    },
+    {
+      "id": "4456b9350b2307a6463f",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Aiuto cuoco/a per bistrot informale MARZIALI 1922 Aiuto cuoco",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-cuoco-roma-wyb?from=list",
+      "details": "Aiuto cuoco/a per bistrot informale MARZIALI 1922 Aiuto cuoco€1.600 - 1.800 netti Full time ![Image 2](https://restworld-assets.s3.amazonaws.com/e91371c89f704b36ac7060de15d839fa.jpg?w=3840) Marziali 1922 Roma 10/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-11T06:44:55+00:00",
+      "last_seen": "2026-12-11T06:44:55+00:00",
+      "active": false,
+      "alerted_at": "2026-12-11T06:44:55+00:00"
     },
     {
       "id": "287fa1dc058ac4e764b0",
@@ -8614,6 +8596,24 @@
       "status": "início/idioma a confirmar",
       "first_seen": "2026-09-19T13:40:33+00:00",
       "last_seen": "2026-09-23T13:44:26+00:00",
+      "active": false,
+      "alerted_at": null
+    },
+    {
+      "id": "d48d56e479250a4e1cbd",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Banconista bar per bistrot informale Banconista bar",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-roma-gyd?from=list",
+      "details": "Banconista bar per bistrot informale Banconista bar€1.400 - 1.700 netti Full time ![Image 1](https://restworld-assets.s3.amazonaws.com/e91371c89f704b36ac7060de15d839fa.jpg?w=3840) Marziali 1922 Roma 10/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-11T06:44:55+00:00",
+      "last_seen": "2026-12-11T06:44:55+00:00",
       "active": false,
       "alerted_at": null
     },
