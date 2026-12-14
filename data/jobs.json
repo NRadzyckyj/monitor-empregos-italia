@@ -1,23 +1,61 @@
 {
-  "updated_at": "2026-12-13T05:20:12+00:00",
+  "updated_at": "2026-12-14T04:31:18+00:00",
   "coverage": {
     "Restworld": {
       "status": "público concluído",
-      "checked_at": "2026-12-13T05:20:12+00:00",
+      "checked_at": "2026-12-14T04:31:18+00:00",
       "found": 7
     },
     "Rysto": {
       "status": "público concluído",
-      "checked_at": "2026-12-13T05:20:12+00:00",
+      "checked_at": "2026-12-14T04:31:18+00:00",
       "found": 0
     },
     "RestartGO": {
       "status": "público concluído",
-      "checked_at": "2026-12-13T05:20:12+00:00",
+      "checked_at": "2026-12-14T04:31:18+00:00",
       "found": 0
     }
   },
   "jobs": [
+    {
+      "id": "2614e8e12b2f3dd7be13",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Banconista bar per caffetteria Banconista bar",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-roma-clh?from=list",
+      "details": "Banconista bar per caffetteria Banconista bar€700 - 750 netti Part time Mister TAMO Roma 13/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-14T04:31:18+00:00",
+      "last_seen": "2026-12-14T04:31:18+00:00",
+      "active": true,
+      "alerted_at": "2026-12-14T04:31:18+00:00"
+    },
+    {
+      "id": "cfb76c71dba47e24b4a9",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per caffetteria bistrot Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-roma-gzn?from=list",
+      "details": "Cameriere/a per caffetteria bistrot Cameriere€950 - 1.000 netti Part time Mister TAMO Roma 13/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-14T04:31:18+00:00",
+      "last_seen": "2026-12-14T04:31:18+00:00",
+      "active": true,
+      "alerted_at": "2026-12-14T04:31:18+00:00"
+    },
     {
       "id": "75f0060d86e8a79e7ab3",
       "source": "Restworld",
@@ -32,45 +70,27 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-13T05:20:12+00:00",
-      "last_seen": "2026-12-13T05:20:12+00:00",
+      "last_seen": "2026-12-14T04:31:18+00:00",
       "active": true,
       "alerted_at": "2026-12-13T05:20:12+00:00"
     },
     {
-      "id": "7d0121e1f95a7fbed5e5",
+      "id": "7921dda19cd24c3cdd00",
       "source": "Restworld",
       "confidence": "alta",
-      "title": "Cameriere/a per locale Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-bari-gzv?from=list",
-      "details": "Cameriere/a per locale Cameriere€23k - 27k RAL Full time Liberrima Bari 12/12/26",
+      "title": "Cameriere/a per ristorante American Barbecue Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-dorzano-cmn?from=list",
+      "details": "Cameriere/a per ristorante American Barbecue Cameriere€1.200 - 1.500 netti Full time Jamboree American Barbecue Dorzano 13/12/26",
       "priority": 3,
       "reasons": [
         "sem experiência longa explícita",
         "fonte verificada"
       ],
       "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-13T05:20:12+00:00",
-      "last_seen": "2026-12-13T05:20:12+00:00",
+      "first_seen": "2026-12-14T04:31:18+00:00",
+      "last_seen": "2026-12-14T04:31:18+00:00",
       "active": true,
-      "alerted_at": "2026-12-13T05:20:12+00:00"
-    },
-    {
-      "id": "d1bcc6c6b04e68b55f9c",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Lavapiatti per hotel informale Lavapiatti",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-lavapiatti-sauze_d-oulx-iks?from=list",
-      "details": "Lavapiatti per hotel informale Lavapiatti€1.400 - 1.500 netti Full time Hotel Stella Alpina Sauze d'Oulx 12/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-13T05:20:12+00:00",
-      "last_seen": "2026-12-13T05:20:12+00:00",
-      "active": true,
-      "alerted_at": "2026-12-13T05:20:12+00:00"
+      "alerted_at": "2026-12-14T04:31:18+00:00"
     },
     {
       "id": "12a1f006d4fe2d36b8c6",
@@ -9230,40 +9250,22 @@
       "alerted_at": "2026-12-08T03:07:22+00:00"
     },
     {
-      "id": "7abd437e33677d51e3bf",
+      "id": "7d0121e1f95a7fbed5e5",
       "source": "Restworld",
       "confidence": "alta",
-      "title": "Cameriere/a per locale di nuova apertura Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-marina_di_pisa-zin",
-      "details": "Cameriere/a per locale di nuova apertura Cameriere€1.500 - 2.000 netti Full time Mahalo Food & Drink Marina di Pisa 04/12/26",
+      "title": "Cameriere/a per locale Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-bari-gzv?from=list",
+      "details": "Cameriere/a per locale Cameriere€23k - 27k RAL Full time Liberrima Bari 12/12/26",
       "priority": 3,
       "reasons": [
         "sem experiência longa explícita",
         "fonte verificada"
       ],
       "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-05T21:26:12+00:00",
-      "last_seen": "2026-12-09T00:16:00+00:00",
+      "first_seen": "2026-12-13T05:20:12+00:00",
+      "last_seen": "2026-12-13T05:20:12+00:00",
       "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "f9a63ca46ff1b86a7afd",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per osteria di mare Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-monopoli-bpm",
-      "details": "Cameriere/a per osteria di mare Cameriere€1.500 - 2.000 netti Full time Ristorante Almarea - Osteria di mare Monopoli 07/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-09T00:16:00+00:00",
-      "last_seen": "2026-12-09T00:16:00+00:00",
-      "active": false,
-      "alerted_at": null
+      "alerted_at": "2026-12-13T05:20:12+00:00"
     }
   ]
 }
