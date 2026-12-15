@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-14T04:31:18+00:00",
+  "updated_at": "2026-12-15T10:57:07+00:00",
   "coverage": {
     "Restworld": {
       "status": "público concluído",
-      "checked_at": "2026-12-14T04:31:18+00:00",
+      "checked_at": "2026-12-15T10:57:07+00:00",
       "found": 7
     },
     "Rysto": {
       "status": "público concluído",
-      "checked_at": "2026-12-14T04:31:18+00:00",
+      "checked_at": "2026-12-15T10:57:07+00:00",
       "found": 0
     },
     "RestartGO": {
       "status": "público concluído",
-      "checked_at": "2026-12-14T04:31:18+00:00",
+      "checked_at": "2026-12-15T10:57:07+00:00",
       "found": 0
     }
   },
   "jobs": [
     {
-      "id": "2614e8e12b2f3dd7be13",
+      "id": "ab35e5e4b93a03167a3e",
       "source": "Restworld",
       "confidence": "alta",
-      "title": "Banconista bar per caffetteria Banconista bar",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-roma-clh?from=list",
-      "details": "Banconista bar per caffetteria Banconista bar€700 - 750 netti Part time Mister TAMO Roma 13/12/26",
+      "title": "Banconista gastronomia per paninoteca informale Banconista gastronomia",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-gastronomia-martina_franca-fod?from=list",
+      "details": "Banconista gastronomia per paninoteca informale Banconista gastronomia€1.200 - 1.300 netti Part time In Baguetteria Martina Franca 15/12/26",
       "priority": 6,
       "reasons": [
         "temporário/part-time",
@@ -32,65 +32,28 @@
         "fonte verificada"
       ],
       "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-14T04:31:18+00:00",
-      "last_seen": "2026-12-14T04:31:18+00:00",
+      "first_seen": "2026-12-15T10:57:07+00:00",
+      "last_seen": "2026-12-15T10:57:07+00:00",
       "active": true,
-      "alerted_at": "2026-12-14T04:31:18+00:00"
+      "alerted_at": "2026-12-15T10:57:07+00:00"
     },
     {
-      "id": "cfb76c71dba47e24b4a9",
+      "id": "228b0a3066cff5acb53f",
       "source": "Restworld",
       "confidence": "alta",
-      "title": "Cameriere/a per caffetteria bistrot Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-roma-gzn?from=list",
-      "details": "Cameriere/a per caffetteria bistrot Cameriere€950 - 1.000 netti Part time Mister TAMO Roma 13/12/26",
-      "priority": 6,
-      "reasons": [
-        "temporário/part-time",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-14T04:31:18+00:00",
-      "last_seen": "2026-12-14T04:31:18+00:00",
-      "active": true,
-      "alerted_at": "2026-12-14T04:31:18+00:00"
-    },
-    {
-      "id": "75f0060d86e8a79e7ab3",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Addetto/a cucina per fast food - Nuova Apertura Addetto cucina",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-cucina-treviso-uvu?from=list",
-      "details": "Addetto/a cucina per fast food - Nuova Apertura Addetto cucina€10 - 10 netti all'ora Full time CRASHIT - Treviso Treviso 12/12/26",
+      "title": "Cameriere/a per bistrot e cocktail bar Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-milano-gbf?from=list",
+      "details": "Cameriere/a per bistrot e cocktail bar Cameriere€1.600 - 1.800 netti Full time CUBE Milano Brera Milano 14/12/26",
       "priority": 3,
       "reasons": [
         "sem experiência longa explícita",
         "fonte verificada"
       ],
       "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-13T05:20:12+00:00",
-      "last_seen": "2026-12-14T04:31:18+00:00",
+      "first_seen": "2026-12-15T10:57:07+00:00",
+      "last_seen": "2026-12-15T10:57:07+00:00",
       "active": true,
-      "alerted_at": "2026-12-13T05:20:12+00:00"
-    },
-    {
-      "id": "7921dda19cd24c3cdd00",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per ristorante American Barbecue Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-dorzano-cmn?from=list",
-      "details": "Cameriere/a per ristorante American Barbecue Cameriere€1.200 - 1.500 netti Full time Jamboree American Barbecue Dorzano 13/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-14T04:31:18+00:00",
-      "last_seen": "2026-12-14T04:31:18+00:00",
-      "active": true,
-      "alerted_at": "2026-12-14T04:31:18+00:00"
+      "alerted_at": "2026-12-15T10:57:07+00:00"
     },
     {
       "id": "12a1f006d4fe2d36b8c6",
@@ -2107,6 +2070,25 @@
       "alerted_at": "2026-11-24T01:09:12+00:00"
     },
     {
+      "id": "2614e8e12b2f3dd7be13",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Banconista bar per caffetteria Banconista bar",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-roma-clh?from=list",
+      "details": "Banconista bar per caffetteria Banconista bar€700 - 750 netti Part time Mister TAMO Roma 13/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-14T04:31:18+00:00",
+      "last_seen": "2026-12-14T04:31:18+00:00",
+      "active": false,
+      "alerted_at": "2026-12-14T04:31:18+00:00"
+    },
+    {
       "id": "0e6c4ca79ab1175d2014",
       "source": "Restworld",
       "confidence": "alta",
@@ -2960,6 +2942,25 @@
       "last_seen": "2026-10-27T18:51:57+00:00",
       "active": false,
       "alerted_at": "2026-10-23T17:56:05+00:00"
+    },
+    {
+      "id": "cfb76c71dba47e24b4a9",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per caffetteria bistrot Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-roma-gzn?from=list",
+      "details": "Cameriere/a per caffetteria bistrot Cameriere€950 - 1.000 netti Part time Mister TAMO Roma 13/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-14T04:31:18+00:00",
+      "last_seen": "2026-12-14T04:31:18+00:00",
+      "active": false,
+      "alerted_at": "2026-12-14T04:31:18+00:00"
     },
     {
       "id": "7faea088c7f45bbf1ec2",
@@ -6118,6 +6119,24 @@
       "alerted_at": "2026-09-19T13:40:33+00:00"
     },
     {
+      "id": "75f0060d86e8a79e7ab3",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Addetto/a cucina per fast food - Nuova Apertura Addetto cucina",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-cucina-treviso-uvu?from=list",
+      "details": "Addetto/a cucina per fast food - Nuova Apertura Addetto cucina€10 - 10 netti all'ora Full time CRASHIT - Treviso Treviso 12/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-13T05:20:12+00:00",
+      "last_seen": "2026-12-14T04:31:18+00:00",
+      "active": false,
+      "alerted_at": "2026-12-13T05:20:12+00:00"
+    },
+    {
       "id": "138fb45e78040bc9c199",
       "source": "Restworld",
       "confidence": "alta",
@@ -9248,24 +9267,6 @@
       "last_seen": "2026-12-09T00:16:00+00:00",
       "active": false,
       "alerted_at": "2026-12-08T03:07:22+00:00"
-    },
-    {
-      "id": "7d0121e1f95a7fbed5e5",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per locale Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-bari-gzv?from=list",
-      "details": "Cameriere/a per locale Cameriere€23k - 27k RAL Full time Liberrima Bari 12/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-13T05:20:12+00:00",
-      "last_seen": "2026-12-13T05:20:12+00:00",
-      "active": false,
-      "alerted_at": "2026-12-13T05:20:12+00:00"
     }
   ]
 }
