@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-12-15T10:57:07+00:00",
+  "updated_at": "2026-12-16T06:44:38+00:00",
   "coverage": {
     "Restworld": {
       "status": "público concluído",
-      "checked_at": "2026-12-15T10:57:07+00:00",
+      "checked_at": "2026-12-16T06:44:38+00:00",
       "found": 7
     },
     "Rysto": {
       "status": "público concluído",
-      "checked_at": "2026-12-15T10:57:07+00:00",
+      "checked_at": "2026-12-16T06:44:38+00:00",
       "found": 0
     },
     "RestartGO": {
       "status": "público concluído",
-      "checked_at": "2026-12-15T10:57:07+00:00",
+      "checked_at": "2026-12-16T06:44:38+00:00",
       "found": 0
     }
   },
   "jobs": [
     {
-      "id": "ab35e5e4b93a03167a3e",
+      "id": "f5d8ce61274e6ab80500",
       "source": "Restworld",
       "confidence": "alta",
-      "title": "Banconista gastronomia per paninoteca informale Banconista gastronomia",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-gastronomia-martina_franca-fod?from=list",
-      "details": "Banconista gastronomia per paninoteca informale Banconista gastronomia€1.200 - 1.300 netti Part time In Baguetteria Martina Franca 15/12/26",
+      "title": "Cameriere/a per pizzeria informale Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-torino-whv?from=list",
+      "details": "Cameriere/a per pizzeria informale Cameriere€680 lordi Part time ![Image 1](https://restworld-assets.s3.amazonaws.com/a77c5762fe6b4789b57475fe8d872b3b.jpg?w=3840) Mangia Mangia (Torino) Torino 15/12/26",
       "priority": 6,
       "reasons": [
         "temporário/part-time",
@@ -32,28 +32,46 @@
         "fonte verificada"
       ],
       "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-15T10:57:07+00:00",
-      "last_seen": "2026-12-15T10:57:07+00:00",
+      "first_seen": "2026-12-16T06:44:38+00:00",
+      "last_seen": "2026-12-16T06:44:38+00:00",
       "active": true,
-      "alerted_at": "2026-12-15T10:57:07+00:00"
+      "alerted_at": "2026-12-16T06:44:38+00:00"
     },
     {
-      "id": "228b0a3066cff5acb53f",
+      "id": "6528652e24cd76f69de9",
       "source": "Restworld",
       "confidence": "alta",
-      "title": "Cameriere/a per bistrot e cocktail bar Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-milano-gbf?from=list",
-      "details": "Cameriere/a per bistrot e cocktail bar Cameriere€1.600 - 1.800 netti Full time CUBE Milano Brera Milano 14/12/26",
+      "title": "Addetto/a banco per locale mediterraneo Addetto banco",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-banco-roma-xww?from=list",
+      "details": "Addetto/a banco per locale mediterraneo Addetto banco€1.500 netti Full time Vero Food - EUR Roma 15/12/26",
       "priority": 3,
       "reasons": [
         "sem experiência longa explícita",
         "fonte verificada"
       ],
       "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-15T10:57:07+00:00",
-      "last_seen": "2026-12-15T10:57:07+00:00",
+      "first_seen": "2026-12-16T06:44:38+00:00",
+      "last_seen": "2026-12-16T06:44:38+00:00",
       "active": true,
-      "alerted_at": "2026-12-15T10:57:07+00:00"
+      "alerted_at": "2026-12-16T06:44:38+00:00"
+    },
+    {
+      "id": "31428effec07b05d85b8",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Capo pizzaiolo/a per osteria informale Capo pizzaiolo",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-capo-pizzaiolo-malmo-yfr?from=list",
+      "details": "Capo pizzaiolo/a per osteria informale Capo pizzaiolo€2.400 netti Full time Osteria Di Lá Malmö 15/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-16T06:44:38+00:00",
+      "last_seen": "2026-12-16T06:44:38+00:00",
+      "active": true,
+      "alerted_at": "2026-12-16T06:44:38+00:00"
     },
     {
       "id": "12a1f006d4fe2d36b8c6",
@@ -2372,6 +2390,25 @@
       "last_seen": "2026-11-09T23:06:33+00:00",
       "active": false,
       "alerted_at": "2026-11-09T23:06:33+00:00"
+    },
+    {
+      "id": "ab35e5e4b93a03167a3e",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Banconista gastronomia per paninoteca informale Banconista gastronomia",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-gastronomia-martina_franca-fod?from=list",
+      "details": "Banconista gastronomia per paninoteca informale Banconista gastronomia€1.200 - 1.300 netti Part time In Baguetteria Martina Franca 15/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-15T10:57:07+00:00",
+      "last_seen": "2026-12-15T10:57:07+00:00",
+      "active": false,
+      "alerted_at": "2026-12-15T10:57:07+00:00"
     },
     {
       "id": "621894587d3af6eeb496",
@@ -9231,42 +9268,6 @@
       "last_seen": "2026-10-27T18:51:57+00:00",
       "active": false,
       "alerted_at": "2026-10-25T17:10:45+00:00"
-    },
-    {
-      "id": "b5ccc1a7bef3c698acee",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Banconista bar per wine bar Banconista bar",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-treviso-cxv",
-      "details": "Banconista bar per wine bar Banconista bar€1.600 - 1.800 netti Full time Cantinetta Venegazzu Treviso 08/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-09T00:16:00+00:00",
-      "last_seen": "2026-12-09T00:16:00+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "b1b4c2c738ba2bddbd5f",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Banconista gastronomia per osteria informale Banconista gastronomia",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-gastronomia-cavalo-tbm",
-      "details": "Banconista gastronomia per osteria informale Banconista gastronomia€20k - 24k RAL Full time Osteria Cavalo in Valpolicella Cavalo 07/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-08T03:07:22+00:00",
-      "last_seen": "2026-12-09T00:16:00+00:00",
-      "active": false,
-      "alerted_at": "2026-12-08T03:07:22+00:00"
     }
   ]
 }
