@@ -1,133 +1,23 @@
 {
-  "updated_at": "2026-12-18T18:18:47+00:00",
+  "updated_at": "2026-12-19T17:48:33+00:00",
   "coverage": {
     "Restworld": {
-      "status": "público concluído",
-      "checked_at": "2026-12-18T18:18:47+00:00",
-      "found": 7
+      "status": "falhou",
+      "checked_at": "2026-12-19T17:48:33+00:00",
+      "detail": "HTTP Error 401: Unauthorized"
     },
     "Rysto": {
-      "status": "público concluído",
-      "checked_at": "2026-12-18T18:18:47+00:00",
-      "found": 0
+      "status": "falhou",
+      "checked_at": "2026-12-19T17:48:33+00:00",
+      "detail": "HTTP Error 401: Unauthorized"
     },
     "RestartGO": {
-      "status": "público concluído",
-      "checked_at": "2026-12-18T18:18:47+00:00",
-      "found": 0
+      "status": "falhou",
+      "checked_at": "2026-12-19T17:48:33+00:00",
+      "detail": "HTTP Error 401: Unauthorized"
     }
   },
   "jobs": [
-    {
-      "id": "7fc60fe720a27765353a",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per caffetteria Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-milano-lox?from=list",
-      "details": "Cameriere/a per caffetteria Cameriere€900 - 1.000 lordi Part time Casa Capitano Milano 18/12/26",
-      "priority": 6,
-      "reasons": [
-        "temporário/part-time",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-18T18:18:47+00:00",
-      "last_seen": "2026-12-18T18:18:47+00:00",
-      "active": true,
-      "alerted_at": "2026-12-18T18:18:47+00:00"
-    },
-    {
-      "id": "bd183ab95420b4116ca5",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Pizzaiolo/a con esperienza per pizzeria Capo pizzaiolo",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-capo-pizzaiolo-nichelino-ozh?from=list",
-      "details": "Pizzaiolo/a con esperienza per pizzeria Capo pizzaiolo€1.800 - 2.000 netti Part time VIAGGIO Pizza Bar Nichelino 18/12/26",
-      "priority": 6,
-      "reasons": [
-        "temporário/part-time",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-18T18:18:47+00:00",
-      "last_seen": "2026-12-18T18:18:47+00:00",
-      "active": true,
-      "alerted_at": "2026-12-18T18:18:47+00:00"
-    },
-    {
-      "id": "ab37df14d45a38fa0353",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Banconista bar per bar e pasticceria Banconista bar",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-alessandria-nbz?from=list",
-      "details": "Banconista bar per bar e pasticceria Banconista bar€1.200 - 1.450 netti Full time Fanciot Alessandria 18/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-18T18:18:47+00:00",
-      "last_seen": "2026-12-18T18:18:47+00:00",
-      "active": true,
-      "alerted_at": "2026-12-18T18:18:47+00:00"
-    },
-    {
-      "id": "12e4fb7b95bc8a94b3e6",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Banconista bar per hotel tre stelle superior Banconista bar",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-ziano_di_fiemme-tmm?from=list",
-      "details": "Banconista bar per hotel tre stelle superior Banconista bar€1.600 - 1.800 netti Full time Hotel Nele Ziano di Fiemme 18/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-18T18:18:47+00:00",
-      "last_seen": "2026-12-18T18:18:47+00:00",
-      "active": true,
-      "alerted_at": "2026-12-18T18:18:47+00:00"
-    },
-    {
-      "id": "3c516abb0a24a49d3eaa",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Banconista bar per locale Banconista bar",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-bellano-xnf?from=list",
-      "details": "Banconista bar per locale Banconista bar€1.200 - 1.800 netti Full time Bar Testori Bellano 18/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-18T18:18:47+00:00",
-      "last_seen": "2026-12-18T18:18:47+00:00",
-      "active": true,
-      "alerted_at": null
-    },
-    {
-      "id": "13ef1c55f461f2750e08",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Commis di sala per ristorante e pizzeria Commis di sala",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-commis-di-sala-lipomo-cqt?from=list",
-      "details": "Commis di sala per ristorante e pizzeria Commis di sala€1.700 - 1.950 netti Full time Delfino Blu Lipomo 18/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-18T18:18:47+00:00",
-      "last_seen": "2026-12-18T18:18:47+00:00",
-      "active": true,
-      "alerted_at": null
-    },
     {
       "id": "12a1f006d4fe2d36b8c6",
       "source": "Restworld",
@@ -3036,6 +2926,25 @@
       "alerted_at": "2026-10-23T17:56:05+00:00"
     },
     {
+      "id": "7fc60fe720a27765353a",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per caffetteria Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-milano-lox?from=list",
+      "details": "Cameriere/a per caffetteria Cameriere€900 - 1.000 lordi Part time Casa Capitano Milano 18/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-18T18:18:47+00:00",
+      "last_seen": "2026-12-18T18:18:47+00:00",
+      "active": false,
+      "alerted_at": "2026-12-18T18:18:47+00:00"
+    },
+    {
       "id": "cfb76c71dba47e24b4a9",
       "source": "Restworld",
       "confidence": "alta",
@@ -4649,6 +4558,25 @@
       "last_seen": "2026-12-09T00:16:00+00:00",
       "active": false,
       "alerted_at": "2026-12-06T21:26:39+00:00"
+    },
+    {
+      "id": "bd183ab95420b4116ca5",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Pizzaiolo/a con esperienza per pizzeria Capo pizzaiolo",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-capo-pizzaiolo-nichelino-ozh?from=list",
+      "details": "Pizzaiolo/a con esperienza per pizzeria Capo pizzaiolo€1.800 - 2.000 netti Part time VIAGGIO Pizza Bar Nichelino 18/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-18T18:18:47+00:00",
+      "last_seen": "2026-12-18T18:18:47+00:00",
+      "active": false,
+      "alerted_at": "2026-12-18T18:18:47+00:00"
     },
     {
       "id": "a79e6b9438a97c67ff7d",
@@ -8878,6 +8806,24 @@
       "alerted_at": "2026-09-13T13:40:41+00:00"
     },
     {
+      "id": "ab37df14d45a38fa0353",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Banconista bar per bar e pasticceria Banconista bar",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-alessandria-nbz?from=list",
+      "details": "Banconista bar per bar e pasticceria Banconista bar€1.200 - 1.450 netti Full time Fanciot Alessandria 18/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-18T18:18:47+00:00",
+      "last_seen": "2026-12-18T18:18:47+00:00",
+      "active": false,
+      "alerted_at": "2026-12-18T18:18:47+00:00"
+    },
+    {
       "id": "bf5abfe86affcdb43ea7",
       "source": "Restworld",
       "confidence": "alta",
@@ -9238,6 +9184,42 @@
       "alerted_at": null
     },
     {
+      "id": "12e4fb7b95bc8a94b3e6",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Banconista bar per hotel tre stelle superior Banconista bar",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-ziano_di_fiemme-tmm?from=list",
+      "details": "Banconista bar per hotel tre stelle superior Banconista bar€1.600 - 1.800 netti Full time Hotel Nele Ziano di Fiemme 18/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-18T18:18:47+00:00",
+      "last_seen": "2026-12-18T18:18:47+00:00",
+      "active": false,
+      "alerted_at": "2026-12-18T18:18:47+00:00"
+    },
+    {
+      "id": "3c516abb0a24a49d3eaa",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Banconista bar per locale Banconista bar",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-bellano-xnf?from=list",
+      "details": "Banconista bar per locale Banconista bar€1.200 - 1.800 netti Full time Bar Testori Bellano 18/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-18T18:18:47+00:00",
+      "last_seen": "2026-12-18T18:18:47+00:00",
+      "active": false,
+      "alerted_at": null
+    },
+    {
       "id": "ef5ce3fc7c25b48a1ef9",
       "source": "Restworld",
       "confidence": "alta",
@@ -9272,6 +9254,24 @@
       "last_seen": "2026-11-13T20:37:15+00:00",
       "active": false,
       "alerted_at": "2026-11-13T20:37:15+00:00"
+    },
+    {
+      "id": "13ef1c55f461f2750e08",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Commis di sala per ristorante e pizzeria Commis di sala",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-commis-di-sala-lipomo-cqt?from=list",
+      "details": "Commis di sala per ristorante e pizzeria Commis di sala€1.700 - 1.950 netti Full time Delfino Blu Lipomo 18/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-18T18:18:47+00:00",
+      "last_seen": "2026-12-18T18:18:47+00:00",
+      "active": false,
+      "alerted_at": null
     }
   ]
 }
