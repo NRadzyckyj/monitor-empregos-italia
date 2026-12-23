@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-22T19:59:30+00:00",
+  "updated_at": "2026-12-23T19:40:25+00:00",
   "coverage": {
     "Restworld": {
       "status": "público concluído",
-      "checked_at": "2026-12-22T19:59:30+00:00",
+      "checked_at": "2026-12-23T19:40:25+00:00",
       "found": 50
     },
     "Rysto": {
       "status": "público concluído",
-      "checked_at": "2026-12-22T19:59:30+00:00",
+      "checked_at": "2026-12-23T19:40:25+00:00",
       "found": 0
     },
     "RestartGO": {
       "status": "público concluído",
-      "checked_at": "2026-12-22T19:59:30+00:00",
+      "checked_at": "2026-12-23T19:40:25+00:00",
       "found": 0
     }
   },
@@ -33,28 +33,9 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-22T19:59:30+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": "2026-12-22T19:59:30+00:00"
-    },
-    {
-      "id": "67281722943352e9173b",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Addetto/a banco per paninoteca Addetto banco",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-banco-livorno-wnj?from=list",
-      "details": "Addetto/a banco per paninoteca Addetto banco€1.200 - 1.350 netti Part time BONO DA MORI Livorno 19/12/26",
-      "priority": 6,
-      "reasons": [
-        "temporário/part-time",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
-      "active": true,
-      "alerted_at": "2026-12-21T21:47:54+00:00"
     },
     {
       "id": "3a49b7b6e0cbf08e782a",
@@ -71,7 +52,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": "2026-12-21T21:47:54+00:00"
     },
@@ -90,7 +71,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": "2026-12-21T21:47:54+00:00"
     },
@@ -109,9 +90,28 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": "2026-12-21T21:47:54+00:00"
+    },
+    {
+      "id": "9c14de624b413a3bbcc9",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Addetto/a cucina per piadineria Addetto cucina",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-cucina-verona-xij?from=list",
+      "details": "Addetto/a cucina per piadineria Addetto cucina€1.050 - 1.200 netti Part time Verona 09/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
+      "active": true,
+      "alerted_at": "2026-12-23T19:40:25+00:00"
     },
     {
       "id": "72cee3fcf0da6df81dbc",
@@ -128,9 +128,28 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": "2026-12-22T19:59:30+00:00"
+    },
+    {
+      "id": "2c3dc19878306bbcd713",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Aiuto pasticciere/a per pasticceria e caffetteria Aiuto pasticciere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-pasticciere-valmontone-ouz?from=list",
+      "details": "Aiuto pasticciere/a per pasticceria e caffetteria Aiuto pasticciere€1.500 netti Part time L'officina Del Dolce Valmontone 23/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
+      "active": true,
+      "alerted_at": "2026-12-23T19:40:25+00:00"
     },
     {
       "id": "7c02feda707271a978d9",
@@ -147,7 +166,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-22T19:59:30+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": "2026-12-22T19:59:30+00:00"
     },
@@ -166,9 +185,28 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-18T18:18:47+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": "2026-12-18T18:18:47+00:00"
+    },
+    {
+      "id": "52837bda9b423b4df4ee",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per osteria e cicchetteria veneziana Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-cormons-amx?from=list",
+      "details": "Cameriere/a per osteria e cicchetteria veneziana Cameriere€1.100 - 1.200 netti Part time Il Bacaro Foresto • Osteria Cicchetteria Veneziana | Cormons Cormons 23/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
+      "active": true,
+      "alerted_at": "2026-12-23T19:40:25+00:00"
     },
     {
       "id": "f31bbe99c91644a518f0",
@@ -185,7 +223,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": "2026-12-22T19:59:30+00:00"
     },
@@ -204,9 +242,9 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
-      "alerted_at": null
+      "alerted_at": "2026-12-23T19:40:25+00:00"
     },
     {
       "id": "3aa1e5f4340e51b6360d",
@@ -223,7 +261,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -242,7 +280,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-18T18:18:47+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": "2026-12-18T18:18:47+00:00"
     },
@@ -260,7 +298,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -278,7 +316,43 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
+      "active": true,
+      "alerted_at": null
+    },
+    {
+      "id": "9bb354063b2cfc539ebb",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Addetto/a caffetteria per bar gelateria e tavola calda Addetto caffetteria",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-caffetteria-pergine_valsugana-qwj?from=list",
+      "details": "Addetto/a caffetteria per bar gelateria e tavola calda Addetto caffetteria€1.500 - 1.700 netti Full time ![Image 9](https://restworld-assets.s3.amazonaws.com/e038944a17b24eef9758f6b151fa5a72.jpg?w=3840) Cafè L'incontro Pergine Valsugana 10/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-11T06:44:55+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
+      "active": true,
+      "alerted_at": "2026-12-11T06:44:55+00:00"
+    },
+    {
+      "id": "e77268a0bcf144a74802",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Aiuto cuoco/a per enoteca Aiuto cuoco",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-cuoco-roma-jli?from=list",
+      "details": "Aiuto cuoco/a per enoteca Aiuto cuoco€1.400 - 1.800 netti Full time RESTA Vini cucina e quartiere Roma 23/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -296,7 +370,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-22T19:59:30+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -306,7 +380,7 @@
       "confidence": "alta",
       "title": "Aiuto pizzaiolo/a per ristorante pizzeria informale Aiuto pizzaiolo",
       "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-pizzaiolo-druento-mjs?from=list",
-      "details": "Aiuto pizzaiolo/a per ristorante pizzeria informale Aiuto pizzaiolo€1.400 - 1.700 netti Full time ![Image 11](https://restworld-assets.s3.amazonaws.com/8444441cdfab423488779bbdccacf727.png?w=3840) OCA - Onnivori Con Appetito Druento 14/12/26",
+      "details": "Aiuto pizzaiolo/a per ristorante pizzeria informale Aiuto pizzaiolo€1.400 - 1.700 netti Full time ![Image 8](https://restworld-assets.s3.amazonaws.com/8444441cdfab423488779bbdccacf727.png?w=3840) OCA - Onnivori Con Appetito Druento 14/12/26",
       "priority": 3,
       "reasons": [
         "sem experiência longa explícita",
@@ -314,7 +388,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -324,7 +398,7 @@
       "confidence": "alta",
       "title": "Banconista bar per bakery Banconista bar",
       "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-patrica-wdy?from=list",
-      "details": "Banconista bar per bakery Banconista bar€1.300 - 1.500 netti Full time GD Bakery Patrica 16/12/26",
+      "details": "Banconista bar per bakery Banconista bar€1.300 - 1.500 netti Full time Patrica 16/12/26",
       "priority": 3,
       "reasons": [
         "sem experiência longa explícita",
@@ -332,27 +406,9 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-16T21:53:18+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": "2026-12-16T21:53:18+00:00"
-    },
-    {
-      "id": "ab37df14d45a38fa0353",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Banconista bar per bar e pasticceria Banconista bar",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-alessandria-nbz?from=list",
-      "details": "Banconista bar per bar e pasticceria Banconista bar€1.200 - 1.450 netti Full time Fanciot Alessandria 18/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-18T18:18:47+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
-      "active": true,
-      "alerted_at": "2026-12-18T18:18:47+00:00"
     },
     {
       "id": "9cde9007971eadff5142",
@@ -368,25 +424,25 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": null
     },
     {
-      "id": "228b0a3066cff5acb53f",
+      "id": "2c4a4d311705bab82216",
       "source": "Restworld",
       "confidence": "alta",
-      "title": "Cameriere/a per bistrot e cocktail bar Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-milano-gbf?from=list",
-      "details": "Cameriere/a per bistrot e cocktail bar Cameriere€1.600 - 1.800 netti Full time CUBE Milano Brera Milano 14/12/26",
+      "title": "Cameriere/a per caffetteria Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-milano-tvk?from=list",
+      "details": "Cameriere/a per caffetteria Cameriere€1.400 - 1.400 netti Full time Caffè Maramao Milano 23/12/26",
       "priority": 3,
       "reasons": [
         "sem experiência longa explícita",
         "fonte verificada"
       ],
       "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "first_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -404,7 +460,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-22T19:59:30+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -422,7 +478,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-22T19:59:30+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -440,25 +496,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
-      "active": true,
-      "alerted_at": null
-    },
-    {
-      "id": "7921dda19cd24c3cdd00",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a per ristorante American Barbecue Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-dorzano-cmn?from=list",
-      "details": "Cameriere/a per ristorante American Barbecue Cameriere€1.200 - 1.500 netti Full time Jamboree American Barbecue Dorzano 13/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -476,7 +514,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -494,7 +532,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -512,7 +550,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -530,25 +568,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-18T18:18:47+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
-      "active": true,
-      "alerted_at": null
-    },
-    {
-      "id": "dfdc7215bfc8a459b16a",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Pizzaiolo/a per pizzeria street food Pizzaiolo",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-pizzaiolo-foiano_della_chiana-yrx?from=list",
-      "details": "Pizzaiolo/a per pizzeria street food Pizzaiolo€1.800 - 2.000 netti Full time Michele express Foiano della Chiana 21/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -566,7 +586,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -1405,6 +1425,25 @@
       "last_seen": "2026-09-04T13:43:23+00:00",
       "active": false,
       "alerted_at": "2026-09-02T13:44:01+00:00"
+    },
+    {
+      "id": "67281722943352e9173b",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Addetto/a banco per paninoteca Addetto banco",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-banco-livorno-wnj?from=list",
+      "details": "Addetto/a banco per paninoteca Addetto banco€1.200 - 1.350 netti Part time BONO DA MORI Livorno 19/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-21T21:47:54+00:00",
+      "last_seen": "2026-12-22T19:59:30+00:00",
+      "active": false,
+      "alerted_at": "2026-12-21T21:47:54+00:00"
     },
     {
       "id": "42bc1507e4f0293371ca",
@@ -6368,24 +6407,6 @@
       "alerted_at": null
     },
     {
-      "id": "9bb354063b2cfc539ebb",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Addetto/a caffetteria per bar gelateria e tavola calda Addetto caffetteria",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-caffetteria-pergine_valsugana-qwj?from=list",
-      "details": "Addetto/a caffetteria per bar gelateria e tavola calda Addetto caffetteria€1.500 - 1.700 netti Full time ![Image 10](https://restworld-assets.s3.amazonaws.com/e038944a17b24eef9758f6b151fa5a72.jpg?w=3840) Cafè L'incontro Pergine Valsugana 10/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-11T06:44:55+00:00",
-      "last_seen": "2026-12-21T21:47:54+00:00",
-      "active": false,
-      "alerted_at": "2026-12-11T06:44:55+00:00"
-    },
-    {
       "id": "628c4c8f57944404ae56",
       "source": "Restworld",
       "confidence": "alta",
@@ -9262,24 +9283,6 @@
       "status": "início/idioma a confirmar",
       "first_seen": "2026-10-12T21:49:40+00:00",
       "last_seen": "2026-10-14T18:08:12+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "2d39ab629d8424ff9aec",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Banconista bar per bar caffetteria Banconista bar",
-      "url": "http://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-san_donato_milanese-rhm",
-      "details": "Banconista bar per bar caffetteria Banconista bar€1500-1600 Full time Bar Metro San Donato Milanese San Donato Milanese 07/10/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-10-07T19:27:58+00:00",
-      "last_seen": "2026-10-09T18:56:21+00:00",
       "active": false,
       "alerted_at": null
     }
