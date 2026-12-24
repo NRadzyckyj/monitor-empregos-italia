@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-23T19:40:25+00:00",
+  "updated_at": "2026-12-24T19:38:00+00:00",
   "coverage": {
     "Restworld": {
       "status": "público concluído",
-      "checked_at": "2026-12-23T19:40:25+00:00",
+      "checked_at": "2026-12-24T19:38:00+00:00",
       "found": 50
     },
     "Rysto": {
       "status": "público concluído",
-      "checked_at": "2026-12-23T19:40:25+00:00",
-      "found": 0
+      "checked_at": "2026-12-24T19:38:00+00:00",
+      "found": 8
     },
     "RestartGO": {
       "status": "público concluído",
-      "checked_at": "2026-12-23T19:40:25+00:00",
+      "checked_at": "2026-12-24T19:38:00+00:00",
       "found": 0
     }
   },
@@ -33,7 +33,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-22T19:59:30+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": "2026-12-22T19:59:30+00:00"
     },
@@ -52,26 +52,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
-      "active": true,
-      "alerted_at": "2026-12-21T21:47:54+00:00"
-    },
-    {
-      "id": "5f7d4cf636c43a50501c",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Addetto/a banco per paninoteca Addetto banco",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-banco-lucca-ldc?from=list",
-      "details": "Addetto/a banco per paninoteca Addetto banco€1.350 - 1.500 netti Part time Bono da Morì Lucca 19/12/26",
-      "priority": 6,
-      "reasons": [
-        "temporário/part-time",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": "2026-12-21T21:47:54+00:00"
     },
@@ -90,7 +71,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": "2026-12-21T21:47:54+00:00"
     },
@@ -114,25 +95,6 @@
       "alerted_at": "2026-12-23T19:40:25+00:00"
     },
     {
-      "id": "72cee3fcf0da6df81dbc",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Addetto/a pulizie per bed and breakfast Addetto pulizie",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-pulizie-rozzano-xhh?from=list",
-      "details": "Addetto/a pulizie per bed and breakfast Addetto pulizie€10k - 17k RAL Part time SmartStay Rozzano 21/12/26",
-      "priority": 6,
-      "reasons": [
-        "temporário/part-time",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
-      "active": true,
-      "alerted_at": "2026-12-22T19:59:30+00:00"
-    },
-    {
       "id": "2c3dc19878306bbcd713",
       "source": "Restworld",
       "confidence": "alta",
@@ -147,7 +109,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-23T19:40:25+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": "2026-12-23T19:40:25+00:00"
     },
@@ -166,7 +128,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-22T19:59:30+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": "2026-12-22T19:59:30+00:00"
     },
@@ -185,7 +147,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-18T18:18:47+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": "2026-12-18T18:18:47+00:00"
     },
@@ -204,7 +166,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-23T19:40:25+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": "2026-12-23T19:40:25+00:00"
     },
@@ -214,7 +176,7 @@
       "confidence": "alta",
       "title": "Cameriere/a per pizzeria gourmet Cameriere",
       "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-roletto-ihk?from=list",
-      "details": "Cameriere/a per pizzeria gourmet Cameriere€11 lordi all'ora Part time ![Image 3](https://restworld-assets.s3.amazonaws.com/ef44c1541d9240148d678e41e5a69fd3.png?w=3840) Mangia mangia (Roletto)Roletto 21/12/26",
+      "details": "Cameriere/a per pizzeria gourmet Cameriere€11 lordi all'ora Part time ![Image 3](https://restworld-assets.s3.amazonaws.com/ef44c1541d9240148d678e41e5a69fd3.png?w=3840) Mangia mangia (Roletto) Roletto 21/12/26",
       "priority": 6,
       "reasons": [
         "temporário/part-time",
@@ -223,7 +185,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": "2026-12-22T19:59:30+00:00"
     },
@@ -233,7 +195,7 @@
       "confidence": "alta",
       "title": "Cameriere/a per pizzeria informale Cameriere",
       "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-torino-qqz?from=list",
-      "details": "Cameriere/a per pizzeria informale Cameriere€11 lordi all'ora Part time ![Image 4](https://restworld-assets.s3.amazonaws.com/a77c5762fe6b4789b57475fe8d872b3b.jpg?w=3840) Mangia Mangia (Torino)Torino 21/12/26",
+      "details": "Cameriere/a per pizzeria informale Cameriere€11 lordi all'ora Part time ![Image 4](https://restworld-assets.s3.amazonaws.com/a77c5762fe6b4789b57475fe8d872b3b.jpg?w=3840) Mangia Mangia (Torino) Torino 21/12/26",
       "priority": 6,
       "reasons": [
         "temporário/part-time",
@@ -242,7 +204,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": "2026-12-23T19:40:25+00:00"
     },
@@ -261,9 +223,9 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
-      "alerted_at": null
+      "alerted_at": "2026-12-24T19:38:00+00:00"
     },
     {
       "id": "bd183ab95420b4116ca5",
@@ -280,7 +242,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-18T18:18:47+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": "2026-12-18T18:18:47+00:00"
     },
@@ -298,9 +260,9 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
-      "alerted_at": null
+      "alerted_at": "2026-12-24T19:38:00+00:00"
     },
     {
       "id": "b30b85d894e27f523cbf",
@@ -316,9 +278,9 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
-      "alerted_at": null
+      "alerted_at": "2026-12-24T19:38:00+00:00"
     },
     {
       "id": "9bb354063b2cfc539ebb",
@@ -326,7 +288,7 @@
       "confidence": "alta",
       "title": "Addetto/a caffetteria per bar gelateria e tavola calda Addetto caffetteria",
       "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-caffetteria-pergine_valsugana-qwj?from=list",
-      "details": "Addetto/a caffetteria per bar gelateria e tavola calda Addetto caffetteria€1.500 - 1.700 netti Full time ![Image 9](https://restworld-assets.s3.amazonaws.com/e038944a17b24eef9758f6b151fa5a72.jpg?w=3840) Cafè L'incontro Pergine Valsugana 10/12/26",
+      "details": "Addetto/a caffetteria per bar gelateria e tavola calda Addetto caffetteria€1.500 - 1.700 netti Full time ![Image 8](https://restworld-assets.s3.amazonaws.com/e038944a17b24eef9758f6b151fa5a72.jpg?w=3840) Cafè L'incontro Pergine Valsugana 10/12/26",
       "priority": 3,
       "reasons": [
         "sem experiência longa explícita",
@@ -334,7 +296,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-11T06:44:55+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": "2026-12-11T06:44:55+00:00"
     },
@@ -352,9 +314,9 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-23T19:40:25+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
-      "alerted_at": null
+      "alerted_at": "2026-12-24T19:38:00+00:00"
     },
     {
       "id": "77fab298a6dde8c8b0b1",
@@ -370,25 +332,25 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-22T19:59:30+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": null
     },
     {
-      "id": "fc494628455f1fe63a3d",
+      "id": "63e55117205fcd7199c8",
       "source": "Restworld",
       "confidence": "alta",
-      "title": "Aiuto pizzaiolo/a per ristorante pizzeria informale Aiuto pizzaiolo",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-pizzaiolo-druento-mjs?from=list",
-      "details": "Aiuto pizzaiolo/a per ristorante pizzeria informale Aiuto pizzaiolo€1.400 - 1.700 netti Full time ![Image 8](https://restworld-assets.s3.amazonaws.com/8444441cdfab423488779bbdccacf727.png?w=3840) OCA - Onnivori Con Appetito Druento 14/12/26",
+      "title": "Aiuto pizzaiolo/a per ristorante Aiuto pizzaiolo",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-pizzaiolo-polcenigo-tud?from=list",
+      "details": "Aiuto pizzaiolo/a per ristorante Aiuto pizzaiolo€1.700 - 1.800 netti Full time Ristorante da Genio Polcenigo 24/12/26",
       "priority": 3,
       "reasons": [
         "sem experiência longa explícita",
         "fonte verificada"
       ],
       "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "first_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -406,7 +368,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-16T21:53:18+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": "2026-12-16T21:53:18+00:00"
     },
@@ -424,7 +386,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -442,7 +404,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-23T19:40:25+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -460,7 +422,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-22T19:59:30+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -478,7 +440,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-22T19:59:30+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -496,7 +458,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -514,7 +476,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -532,7 +494,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -550,7 +512,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -568,7 +530,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-18T18:18:47+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -586,7 +548,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -1427,6 +1389,25 @@
       "alerted_at": "2026-09-02T13:44:01+00:00"
     },
     {
+      "id": "5f7d4cf636c43a50501c",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Addetto/a banco per paninoteca Addetto banco",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-banco-lucca-ldc?from=list",
+      "details": "Addetto/a banco per paninoteca Addetto banco€1.350 - 1.500 netti Part time Bono da Morì Lucca 19/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-21T21:47:54+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
+      "active": false,
+      "alerted_at": "2026-12-21T21:47:54+00:00"
+    },
+    {
       "id": "67281722943352e9173b",
       "source": "Restworld",
       "confidence": "alta",
@@ -1957,6 +1938,25 @@
       "last_seen": "2026-12-06T21:26:39+00:00",
       "active": false,
       "alerted_at": "2026-12-06T21:26:39+00:00"
+    },
+    {
+      "id": "72cee3fcf0da6df81dbc",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Addetto/a pulizie per bed and breakfast Addetto pulizie",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-addetto-pulizie-rozzano-xhh?from=list",
+      "details": "Addetto/a pulizie per bed and breakfast Addetto pulizie€10k - 17k RAL Part time SmartStay Rozzano 21/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-21T21:47:54+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
+      "active": false,
+      "alerted_at": "2026-12-22T19:59:30+00:00"
     },
     {
       "id": "d8068f93ac436a4b2a23",
@@ -9197,6 +9197,24 @@
       "alerted_at": "2026-09-13T13:40:41+00:00"
     },
     {
+      "id": "fc494628455f1fe63a3d",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Aiuto pizzaiolo/a per ristorante pizzeria informale Aiuto pizzaiolo",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-pizzaiolo-druento-mjs?from=list",
+      "details": "Aiuto pizzaiolo/a per ristorante pizzeria informale Aiuto pizzaiolo€1.400 - 1.700 netti Full time ![Image 8](https://restworld-assets.s3.amazonaws.com/8444441cdfab423488779bbdccacf727.png?w=3840) OCA - Onnivori Con Appetito Druento 14/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-21T21:47:54+00:00",
+      "last_seen": "2026-12-23T19:40:25+00:00",
+      "active": false,
+      "alerted_at": null
+    },
+    {
       "id": "4af5408238deaa4b2752",
       "source": "Restworld",
       "confidence": "alta",
@@ -9265,24 +9283,6 @@
       "status": "início/idioma a confirmar",
       "first_seen": "2026-10-14T18:08:12+00:00",
       "last_seen": "2026-10-15T17:51:03+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "199cd863f11b733f8c8d",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Banconista bar per bar caffetteria Banconista bar",
-      "url": "http://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-san_donato_milanese-zag",
-      "details": "Banconista bar per bar caffetteria Banconista bar€1500-1600 Full time Bar Metro San Donato Milanese San Donato Milanese 12/10/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-10-12T21:49:40+00:00",
-      "last_seen": "2026-10-14T18:08:12+00:00",
       "active": false,
       "alerted_at": null
     }
