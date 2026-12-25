@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-24T19:38:00+00:00",
+  "updated_at": "2026-12-25T19:25:05+00:00",
   "coverage": {
     "Restworld": {
       "status": "público concluído",
-      "checked_at": "2026-12-24T19:38:00+00:00",
+      "checked_at": "2026-12-25T19:25:05+00:00",
       "found": 50
     },
     "Rysto": {
       "status": "público concluído",
-      "checked_at": "2026-12-24T19:38:00+00:00",
+      "checked_at": "2026-12-25T19:25:05+00:00",
       "found": 8
     },
     "RestartGO": {
       "status": "público concluído",
-      "checked_at": "2026-12-24T19:38:00+00:00",
+      "checked_at": "2026-12-25T19:25:05+00:00",
       "found": 0
     }
   },
@@ -33,7 +33,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-22T19:59:30+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
       "alerted_at": "2026-12-22T19:59:30+00:00"
     },
@@ -52,7 +52,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
       "alerted_at": "2026-12-21T21:47:54+00:00"
     },
@@ -71,7 +71,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
       "alerted_at": "2026-12-21T21:47:54+00:00"
     },
@@ -95,44 +95,6 @@
       "alerted_at": "2026-12-23T19:40:25+00:00"
     },
     {
-      "id": "2c3dc19878306bbcd713",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Aiuto pasticciere/a per pasticceria e caffetteria Aiuto pasticciere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-pasticciere-valmontone-ouz?from=list",
-      "details": "Aiuto pasticciere/a per pasticceria e caffetteria Aiuto pasticciere€1.500 netti Part time L'officina Del Dolce Valmontone 23/12/26",
-      "priority": 6,
-      "reasons": [
-        "temporário/part-time",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-23T19:40:25+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
-      "active": true,
-      "alerted_at": "2026-12-23T19:40:25+00:00"
-    },
-    {
-      "id": "7c02feda707271a978d9",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Banconista bar per pasticceria e caffetteria Banconista bar",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-valmontone-xkb?from=list",
-      "details": "Banconista bar per pasticceria e caffetteria Banconista bar€1.500 lordi Part time L'officina Del Dolce Valmontone 22/12/26",
-      "priority": 6,
-      "reasons": [
-        "temporário/part-time",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-22T19:59:30+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
-      "active": true,
-      "alerted_at": "2026-12-22T19:59:30+00:00"
-    },
-    {
       "id": "7fc60fe720a27765353a",
       "source": "Restworld",
       "confidence": "alta",
@@ -147,7 +109,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-18T18:18:47+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
       "alerted_at": "2026-12-18T18:18:47+00:00"
     },
@@ -166,7 +128,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-23T19:40:25+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
       "alerted_at": "2026-12-23T19:40:25+00:00"
     },
@@ -176,7 +138,7 @@
       "confidence": "alta",
       "title": "Cameriere/a per pizzeria gourmet Cameriere",
       "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-roletto-ihk?from=list",
-      "details": "Cameriere/a per pizzeria gourmet Cameriere€11 lordi all'ora Part time ![Image 3](https://restworld-assets.s3.amazonaws.com/ef44c1541d9240148d678e41e5a69fd3.png?w=3840) Mangia mangia (Roletto) Roletto 21/12/26",
+      "details": "Cameriere/a per pizzeria gourmet Cameriere€11 lordi all'ora Part time ![Image 3](https://restworld-assets.s3.amazonaws.com/ef44c1541d9240148d678e41e5a69fd3.png?w=3840) Mangia mangia (Roletto)Roletto 21/12/26",
       "priority": 6,
       "reasons": [
         "temporário/part-time",
@@ -185,7 +147,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
       "alerted_at": "2026-12-22T19:59:30+00:00"
     },
@@ -195,7 +157,7 @@
       "confidence": "alta",
       "title": "Cameriere/a per pizzeria informale Cameriere",
       "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-torino-qqz?from=list",
-      "details": "Cameriere/a per pizzeria informale Cameriere€11 lordi all'ora Part time ![Image 4](https://restworld-assets.s3.amazonaws.com/a77c5762fe6b4789b57475fe8d872b3b.jpg?w=3840) Mangia Mangia (Torino) Torino 21/12/26",
+      "details": "Cameriere/a per pizzeria informale Cameriere€11 lordi all'ora Part time ![Image 4](https://restworld-assets.s3.amazonaws.com/a77c5762fe6b4789b57475fe8d872b3b.jpg?w=3840) Mangia Mangia (Torino)Torino 21/12/26",
       "priority": 6,
       "reasons": [
         "temporário/part-time",
@@ -204,28 +166,9 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
       "alerted_at": "2026-12-23T19:40:25+00:00"
-    },
-    {
-      "id": "3aa1e5f4340e51b6360d",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Lavapiatti per ristorante Lavapiatti",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-lavapiatti-busto_arsizio-hcr?from=list",
-      "details": "Lavapiatti per ristorante Lavapiatti€8 - 10 netti all'ora Part time Tavolo Unico Busto Arsizio 21/12/26",
-      "priority": 6,
-      "reasons": [
-        "temporário/part-time",
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
-      "active": true,
-      "alerted_at": "2026-12-24T19:38:00+00:00"
     },
     {
       "id": "bd183ab95420b4116ca5",
@@ -242,7 +185,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-18T18:18:47+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
       "alerted_at": "2026-12-18T18:18:47+00:00"
     },
@@ -260,7 +203,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
       "alerted_at": "2026-12-24T19:38:00+00:00"
     },
@@ -278,7 +221,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
       "alerted_at": "2026-12-24T19:38:00+00:00"
     },
@@ -314,7 +257,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-23T19:40:25+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
       "alerted_at": "2026-12-24T19:38:00+00:00"
     },
@@ -332,9 +275,9 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-22T19:59:30+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
-      "alerted_at": null
+      "alerted_at": "2026-12-25T19:25:05+00:00"
     },
     {
       "id": "63e55117205fcd7199c8",
@@ -350,9 +293,9 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-24T19:38:00+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
-      "alerted_at": null
+      "alerted_at": "2026-12-25T19:25:05+00:00"
     },
     {
       "id": "66a7e8fc19db05d9fd36",
@@ -368,7 +311,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-16T21:53:18+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
       "alerted_at": "2026-12-16T21:53:18+00:00"
     },
@@ -386,9 +329,9 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
-      "alerted_at": null
+      "alerted_at": "2026-12-25T19:25:05+00:00"
     },
     {
       "id": "2c4a4d311705bab82216",
@@ -404,9 +347,9 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-23T19:40:25+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
-      "alerted_at": null
+      "alerted_at": "2026-12-25T19:25:05+00:00"
     },
     {
       "id": "dc7385257e624b50316a",
@@ -422,7 +365,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-22T19:59:30+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -440,7 +383,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-22T19:59:30+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -458,7 +401,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -476,7 +419,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -494,7 +437,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -512,7 +455,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -530,7 +473,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-18T18:18:47+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -548,7 +491,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-24T19:38:00+00:00",
+      "last_seen": "2026-12-25T19:25:05+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -2396,6 +2339,25 @@
       "alerted_at": "2026-08-30T23:36:46+00:00"
     },
     {
+      "id": "2c3dc19878306bbcd713",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Aiuto pasticciere/a per pasticceria e caffetteria Aiuto pasticciere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-aiuto-pasticciere-valmontone-ouz?from=list",
+      "details": "Aiuto pasticciere/a per pasticceria e caffetteria Aiuto pasticciere€1.500 netti Part time L'officina Del Dolce Valmontone 23/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-23T19:40:25+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
+      "active": false,
+      "alerted_at": "2026-12-23T19:40:25+00:00"
+    },
+    {
       "id": "21210c8d4731ceadc0b7",
       "source": "Restworld",
       "confidence": "alta",
@@ -2869,6 +2831,25 @@
       "last_seen": "2026-09-24T13:45:31+00:00",
       "active": false,
       "alerted_at": "2026-09-24T13:45:31+00:00"
+    },
+    {
+      "id": "7c02feda707271a978d9",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Banconista bar per pasticceria e caffetteria Banconista bar",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-valmontone-xkb?from=list",
+      "details": "Banconista bar per pasticceria e caffetteria Banconista bar€1.500 lordi Part time L'officina Del Dolce Valmontone 22/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-22T19:59:30+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
+      "active": false,
+      "alerted_at": "2026-12-22T19:59:30+00:00"
     },
     {
       "id": "37085bc7aeffc3520f62",
@@ -5130,6 +5111,25 @@
       "last_seen": "2026-12-09T00:16:00+00:00",
       "active": false,
       "alerted_at": "2026-12-06T21:26:39+00:00"
+    },
+    {
+      "id": "3aa1e5f4340e51b6360d",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Lavapiatti per ristorante Lavapiatti",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-lavapiatti-busto_arsizio-hcr?from=list",
+      "details": "Lavapiatti per ristorante Lavapiatti€8 - 10 netti all'ora Part time Tavolo Unico Busto Arsizio 21/12/26",
+      "priority": 6,
+      "reasons": [
+        "temporário/part-time",
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-21T21:47:54+00:00",
+      "last_seen": "2026-12-24T19:38:00+00:00",
+      "active": false,
+      "alerted_at": "2026-12-24T19:38:00+00:00"
     },
     {
       "id": "a79e6b9438a97c67ff7d",
