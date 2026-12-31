@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-30T23:47:39+00:00",
+  "updated_at": "2026-12-31T20:39:13+00:00",
   "coverage": {
     "Restworld": {
       "status": "público concluído",
-      "checked_at": "2026-12-30T23:47:39+00:00",
+      "checked_at": "2026-12-31T20:39:13+00:00",
       "found": 50
     },
     "Rysto": {
       "status": "público concluído",
-      "checked_at": "2026-12-30T23:47:39+00:00",
+      "checked_at": "2026-12-31T20:39:13+00:00",
       "found": 8
     },
     "RestartGO": {
       "status": "público concluído",
-      "checked_at": "2026-12-30T23:47:39+00:00",
+      "checked_at": "2026-12-31T20:39:13+00:00",
       "found": 0
     }
   },
@@ -33,7 +33,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-27T18:33:32+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": "2026-12-27T18:33:32+00:00"
     },
@@ -52,7 +52,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": "2026-12-21T21:47:54+00:00"
     },
@@ -71,7 +71,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-30T23:47:39+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": "2026-12-30T23:47:39+00:00"
     },
@@ -90,7 +90,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-27T18:33:32+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": "2026-12-27T18:33:32+00:00"
     },
@@ -109,7 +109,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-29T20:55:42+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": "2026-12-29T20:55:42+00:00"
     },
@@ -128,7 +128,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-30T23:47:39+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": "2026-12-30T23:47:39+00:00"
     },
@@ -147,7 +147,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-30T23:47:39+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": "2026-12-30T23:47:39+00:00"
     },
@@ -166,7 +166,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-28T23:28:51+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": "2026-12-28T23:28:51+00:00"
     },
@@ -185,7 +185,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-29T20:55:42+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": "2026-12-29T20:55:42+00:00"
     },
@@ -204,7 +204,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-30T23:47:39+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": "2026-12-30T23:47:39+00:00"
     },
@@ -223,7 +223,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-29T20:55:42+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": "2026-12-29T20:55:42+00:00"
     },
@@ -242,7 +242,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-29T20:55:42+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": "2026-12-29T20:55:42+00:00"
     },
@@ -261,7 +261,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-27T18:33:32+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": "2026-12-27T18:33:32+00:00"
     },
@@ -279,9 +279,9 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-29T20:55:42+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
-      "alerted_at": null
+      "alerted_at": "2026-12-31T20:39:13+00:00"
     },
     {
       "id": "b30b85d894e27f523cbf",
@@ -315,7 +315,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-28T23:28:51+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": "2026-12-28T23:28:51+00:00"
     },
@@ -333,9 +333,9 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-30T23:47:39+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
-      "alerted_at": null
+      "alerted_at": "2026-12-31T20:39:13+00:00"
     },
     {
       "id": "eba926c90162b0362e36",
@@ -351,7 +351,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-27T18:33:32+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": "2026-12-27T18:33:32+00:00"
     },
@@ -369,9 +369,9 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-29T20:55:42+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
-      "alerted_at": null
+      "alerted_at": "2026-12-31T20:39:13+00:00"
     },
     {
       "id": "c329f03605d3b15c8b76",
@@ -387,9 +387,9 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-29T20:55:42+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
-      "alerted_at": null
+      "alerted_at": "2026-12-31T20:39:13+00:00"
     },
     {
       "id": "e77268a0bcf144a74802",
@@ -405,7 +405,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-23T19:40:25+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": "2026-12-24T19:38:00+00:00"
     },
@@ -423,7 +423,25 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-30T23:47:39+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
+      "active": true,
+      "alerted_at": null
+    },
+    {
+      "id": "fce7504ee1c7bfdc5466",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Banconista bar per bar caffetteria Banconista bar",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-banconista-bar-san_donato_milanese-tvi?from=list",
+      "details": "Banconista bar per bar caffetteria Banconista bar€1.500 - 1.600 netti Full time Bar Metro San Donato Milanese San Donato Milanese 31/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-31T20:39:13+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -441,7 +459,25 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-28T23:28:51+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
+      "active": true,
+      "alerted_at": null
+    },
+    {
+      "id": "6f493fe88e63cd5195e0",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per bar caffetteria informale Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-gioiosa_marea-sge?from=list",
+      "details": "Cameriere/a per bar caffetteria informale Cameriere€1.200 - 1.500 netti Full time Divino lounge bar Gioiosa Marea 31/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-31T20:39:13+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -459,7 +495,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-23T19:40:25+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": "2026-12-25T19:25:05+00:00"
     },
@@ -477,7 +513,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-27T18:33:32+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -495,7 +531,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-30T23:47:39+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -513,7 +549,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-21T21:47:54+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -531,7 +567,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-30T23:47:39+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -549,7 +585,25 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-27T18:33:32+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
+      "active": true,
+      "alerted_at": null
+    },
+    {
+      "id": "764f9ae6e8a3bfbccc55",
+      "source": "Restworld",
+      "confidence": "alta",
+      "title": "Cameriere/a per ristorante e ski bar in quota Cameriere",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-valtournenche-rvh?from=list",
+      "details": "Cameriere/a per ristorante e ski bar in quota Cameriere€1.800 netti Full time Ristorante Bar Cime Bianche Laghi Valtournenche 31/12/26",
+      "priority": 3,
+      "reasons": [
+        "sem experiência longa explícita",
+        "fonte verificada"
+      ],
+      "status": "início/idioma a confirmar",
+      "first_seen": "2026-12-31T20:39:13+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -567,7 +621,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-28T23:28:51+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -585,25 +639,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-28T23:28:51+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
-      "active": true,
-      "alerted_at": null
-    },
-    {
-      "id": "a19896f4f62151f53427",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Cameriere/a solo per il 31 dicembre (Capodanno)Cameriere",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-cameriere-garino-may?from=list",
-      "details": "Cameriere/a solo per il 31 dicembre (Capodanno)Cameriere€11 netti all'ora Full time ALMA Pizza & Tapas Garino 30/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-30T23:47:39+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -639,25 +675,25 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-18T18:18:47+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": null
     },
     {
-      "id": "06776da387bfe0fe84ae",
+      "id": "af8537d30605321d19bc",
       "source": "Restworld",
       "confidence": "alta",
-      "title": "Pizzaiolo/a per pizzeria napoletana Pizzaiolo",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-pizzaiolo-aiello_del_friuli-sdp?from=list",
-      "details": "Pizzaiolo/a per pizzeria napoletana Pizzaiolo€2.000 netti Full time Antica Pizzeria Da Michele Palmanova Aiello del Friuli 29/12/26",
+      "title": "Lavapiatti per ristorante e chalet in quota Lavapiatti",
+      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-lavapiatti-valtournenche-uee?from=list",
+      "details": "Lavapiatti per ristorante e chalet in quota Lavapiatti€1.600 netti Full time Ristorante Bar Cime Bianche Laghi Valtournenche 31/12/26",
       "priority": 3,
       "reasons": [
         "sem experiência longa explícita",
         "fonte verificada"
       ],
       "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-29T20:55:42+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "first_seen": "2026-12-31T20:39:13+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -675,25 +711,7 @@
       ],
       "status": "início/idioma a confirmar",
       "first_seen": "2026-12-28T23:28:51+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
-      "active": true,
-      "alerted_at": null
-    },
-    {
-      "id": "f3531f9888438b708ad4",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Receptionist per hotel 5 stelle Receptionist",
-      "url": "https://www.restworld.it/posizione/offerta-di-lavoro-receptionist-roma-flp?from=list",
-      "details": "Receptionist per hotel 5 stelle Receptionist€24k - 28k RAL Full time Roma Luxus Hotel Roma 29/12/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-12-29T20:55:42+00:00",
-      "last_seen": "2026-12-30T23:47:39+00:00",
+      "last_seen": "2026-12-31T20:39:13+00:00",
       "active": true,
       "alerted_at": null
     },
@@ -9279,24 +9297,6 @@
       "status": "início/idioma a confirmar",
       "first_seen": "2026-09-18T13:42:58+00:00",
       "last_seen": "2026-09-23T13:44:26+00:00",
-      "active": false,
-      "alerted_at": null
-    },
-    {
-      "id": "12ed737fe2575ac63367",
-      "source": "Restworld",
-      "confidence": "alta",
-      "title": "Aiuto cuoco/a per trattoria Aiuto cuoco",
-      "url": "http://www.restworld.it/posizione/offerta-di-lavoro-aiuto-cuoco-carpi-hww",
-      "details": "Aiuto cuoco/a per trattoria Aiuto cuoco€27000-29000 Full time Trattoria Bar Cantone Carpi 18/09/26",
-      "priority": 3,
-      "reasons": [
-        "sem experiência longa explícita",
-        "fonte verificada"
-      ],
-      "status": "início/idioma a confirmar",
-      "first_seen": "2026-09-18T13:42:58+00:00",
-      "last_seen": "2026-09-22T13:44:27+00:00",
       "active": false,
       "alerted_at": null
     }
